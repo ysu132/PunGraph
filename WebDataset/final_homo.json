@@ -1,0 +1,4018 @@
+{
+    "data": [
+        {
+            "pun_word": "throw, sales proposal",
+            "Pun": "pitch",
+            "sentence": "A baseball player can sell himself to a new team if he has a good pitch.",
+            "id": 1
+        },
+        {
+            "pun_word": "expelled, retired",
+            "Pun": "out",
+            "sentence": "After failing repeated tests requiring me to draw a baseball bat, the drawing teacher shouted at me, “One more, and you’re out!”",
+            "id": 2
+        },
+        {
+            "pun_word": "throw, musical note",
+            "Pun": "pitch",
+            "sentence": "Baseball players don’t sing and play at the same time because they can’t get a good pitch.",
+            "id": 3
+        },
+        {
+            "pun_word": "mitt, compartment in the car",
+            "Pun": "glove",
+            "sentence": "Where do baseball players keep their mitts when they drive? In the glove compartment.",
+            "id": 4
+        },
+        {
+            "pun_word": "tumble, fall in love",
+            "Pun": "fall",
+            "sentence": "I hope you’re a good catcher because I’m starting to fall for you.",
+            "id": 5
+        },
+        {
+            "pun_word": "baseball clubs, flying mammals",
+            "Pun": "bats",
+            "sentence": "Ever wondered why China doesn’t have a baseball team? Because they ate all their bats.",
+            "id": 6
+        },
+        {
+            "pun_word": "baseball seams, uncontrollable laughter",
+            "Pun": "stitches",
+            "sentence": "Did you hear the joke about the baseball?… It will leave you in stitches!",
+            "id": 7
+        },
+        {
+            "pun_word": "dirty, outside fair territory",
+            "Pun": "foul",
+            "sentence": "When a baseball fell in the sewer, it was called a foul ball.",
+            "id": 8
+        },
+        {
+            "pun_word": "contagious, catching a ball",
+            "Pun": "catching",
+            "sentence": "Have you heard about the disease named after a baseball skill? It’s catching",
+            "id": 9
+        },
+        {
+            "pun_word": "profane, outside fair territory",
+            "Pun": "foul",
+            "sentence": "I wanted to tell my friend a joke about his catching style but decided not to because it contained foul language!",
+            "id": 10
+        },
+        {
+            "pun_word": "first game, bottle opener",
+            "Pun": "opener",
+            "sentence": "In the game, the fans couldn’t get soda pop during the doubleheader. It was due to the fact that the home team lost the opener!",
+            "id": 11
+        },
+        {
+            "pun_word": "struck me, occurred to me",
+            "Pun": "hit",
+            "sentence": "I wondered why the baseball was getting bigger. Then it hit me.",
+            "id": 12
+        },
+        {
+            "pun_word": "emotional state, location",
+            "Pun": "place",
+            "sentence": "I’m in a good place right now. Not emotionally – I’m just at the baseball field.",
+            "id": 13
+        },
+        {
+            "pun_word": "throw, sales presentation",
+            "Pun": "pitch",
+            "sentence": "The most important pitch is the next one.",
+            "id": 14
+        },
+        {
+            "pun_word": "baseball clubs, flying mammals",
+            "Pun": "Bats",
+            "sentence": "Why are baseball games at night? Bats sleep during the day.",
+            "id": 15
+        },
+        {
+            "pun_word": "fasten, equalize",
+            "Pun": "tie",
+            "sentence": "Why did the baseball player bring string to the game? He wanted to tie the score",
+            "id": 16
+        },
+        {
+            "pun_word": "tone, throw",
+            "Pun": "pitch",
+            "sentence": "If you sing while playing baseball, you won’t get a good pitch.",
+            "id": 17
+        },
+        {
+            "pun_word": "home plate, dish",
+            "Pun": "plate",
+            "sentence": "Where do catchers sit at lunch? Behind the plate.",
+            "id": 18
+        },
+        {
+            "pun_word": "supporters, cooling devices",
+            "Pun": "fans",
+            "sentence": "Why is Yankee Stadium the coolest place to be? It’s full of fans.",
+            "id": 19
+        },
+        {
+            "pun_word": "baseball, dance",
+            "Pun": "ball",
+            "sentence": "Why was Cinderella kicked off the baseball team? She ran away from the ball.",
+            "id": 20
+        },
+        {
+            "pun_word": "took illegally, advanced to a base",
+            "Pun": "stole",
+            "sentence": "Why did the police officer go to the baseball game? Someone stole second base.",
+            "id": 21
+        },
+        {
+            "pun_word": "insects, fly balls",
+            "Pun": "flies",
+            "sentence": "Why are frogs good baseball players? Because they’re great at catching flies.",
+            "id": 22
+        },
+        {
+            "pun_word": "baseball miss, light by rubbing",
+            "Pun": "strike",
+            "sentence": "Matches don’t like playing baseball because after only one strike, they’re out!",
+            "id": 23
+        },
+        {
+            "pun_word": "perceived by sight, experienced before",
+            "Pun": "seen",
+            "sentence": "What would you get if you crossed a pitcher and the Invisible Man? Pitching like no one has ever seen.",
+            "id": 24
+        },
+        {
+            "pun_word": "playground swings, batting strokes",
+            "Pun": "swings",
+            "sentence": "What is a baseball player’s favorite thing about going to the park? The swings!",
+            "id": 25
+        },
+        {
+            "pun_word": "baseball miss, ignite",
+            "Pun": "strike",
+            "sentence": "Why don’t matches play baseball? One strike and you’re out!",
+            "id": 26
+        },
+        {
+            "pun_word": "ghost, morale",
+            "Pun": "spirit",
+            "sentence": "Why did the baseball team that was at the bottom of the points table chart take a ghost in their team? Because they wanted to add more team spirit!",
+            "id": 27
+        },
+        {
+            "pun_word": "hitter, pancake mix",
+            "Pun": "batter",
+            "sentence": "How is baseball like a pancake? They both need a good batter!",
+            "id": 28
+        },
+        {
+            "pun_word": "baseball thrower, water jug",
+            "Pun": "pitcher",
+            "sentence": "What type of baseball player gives out all the water? The pitcher.",
+            "id": 29
+        },
+        {
+            "pun_word": "mini sandwiches, baseball pitches",
+            "Pun": "sliders",
+            "sentence": "Pitchers never bring full-sized sandwiches to the gathering, only sliders.",
+            "id": 30
+        },
+        {
+            "pun_word": "honest, not curved",
+            "Pun": "straight",
+            "sentence": "The baseball scout asked the pitcher if he had a good curveball… and he wanted a straight answer.",
+            "id": 31
+        },
+        {
+            "pun_word": "insect, fly ball",
+            "Pun": "fly",
+            "sentence": "Why do frogs make good outfielders? Because they never miss a fly.",
+            "id": 32
+        },
+        {
+            "pun_word": "go on a trip, commit a traveling violation",
+            "Pun": "travel",
+            "sentence": "Why don't basketball players ever go on vacation? Because they're afraid of travel!",
+            "id": 33
+        },
+        {
+            "pun_word": "missed-shot recoveries, post-breakup relationships",
+            "Pun": "rebounds",
+            "sentence": "Why did the basketball player go to therapy? He had too many rebounds!",
+            "id": 34
+        },
+        {
+            "pun_word": "higher floor, improved stage",
+            "Pun": "level",
+            "sentence": "Why did the basketball bring a ladder to the game? Because it wanted to take it to the next level!",
+            "id": 35
+        },
+        {
+            "pun_word": "basketball hoops, fishing nets",
+            "Pun": "nets",
+            "sentence": "Why don't fish play basketball? They are scared of the nets!",
+            "id": 36
+        },
+        {
+            "pun_word": "supporters, cooling devices",
+            "Pun": "fans",
+            "sentence": "Basketball players manage to remain cool even during tough matches because they stay closer to the fans.",
+            "id": 37
+        },
+        {
+            "pun_word": "shot attempts, vaccinations",
+            "Pun": "shots",
+            "sentence": "The anti-vax basketball teams lost their game because they didn't take any shots.",
+            "id": 38
+        },
+        {
+            "pun_word": "picks, window screens",
+            "Pun": "screens",
+            "sentence": "Ghosts are the best basketball defenders because they are great at getting through screens.",
+            "id": 39
+        },
+        {
+            "pun_word": "scoreless, meaningless",
+            "Pun": "pointless",
+            "sentence": "A basketball game where nobody scores is pointless.",
+            "id": 40
+        },
+        {
+            "pun_word": "fasten, equalize",
+            "Pun": "tie",
+            "sentence": "Why did the basketball player bring a string to the game? Because he wanted to tie the score!",
+            "id": 41
+        },
+        {
+            "pun_word": "bounce the ball, drool",
+            "Pun": "dribble",
+            "sentence": "Why are basketball players like babies? Because they can't help but dribble!",
+            "id": 42
+        },
+        {
+            "pun_word": "pig, monopolize",
+            "Pun": "hog",
+            "sentence": "Don't play basketball with pigs, they always hog the ball.",
+            "id": 43
+        },
+        {
+            "pun_word": "basketball throws, opportunities",
+            "Pun": "shots",
+            "sentence": "Basketball is like life. You miss 100% of the shots you don't take.",
+            "id": 44
+        },
+        {
+            "pun_word": "violation, profane",
+            "Pun": "foul",
+            "sentence": "I used to be a basketball referee, but I had to quit. I couldn't stand the 'foul' language.",
+            "id": 45
+        },
+        {
+            "pun_word": "vinyl disc, best achievement",
+            "Pun": "record",
+            "sentence": "The basketball MVP couldn't listen to his music because he broke the record.",
+            "id": 46
+        },
+        {
+            "pun_word": "basketball player, high roller",
+            "Pun": "baller",
+            "sentence": "Happy Birthday to the ultimate baller!",
+            "id": 47
+        },
+        {
+            "pun_word": "attempt, photograph",
+            "Pun": "shot",
+            "sentence": "Life is short; make every shot count.",
+            "id": 48
+        },
+        {
+            "pun_word": "famous athlete, celestial body",
+            "Pun": "star",
+            "sentence": "I may not be in the NBA, but I'm a star in my own game.",
+            "id": 49
+        },
+        {
+            "pun_word": "jump, leave",
+            "Pun": "bounce",
+            "sentence": "Let’s bounce!",
+            "id": 50
+        },
+        {
+            "pun_word": "bouncing a ball, drooling",
+            "Pun": "Dribbling",
+            "sentence": "Dribbling my way to success!",
+            "id": 51
+        },
+        {
+            "pun_word": "aiming, firing",
+            "Pun": "shooting",
+            "sentence": "You're shooting for greatness this year!",
+            "id": 52
+        },
+        {
+            "pun_word": "trainer, carriage",
+            "Pun": "coach",
+            "sentence": "Why was Cinderella such a poor basketball player? Her coach was a pumpkin!",
+            "id": 53
+        },
+        {
+            "pun_word": "bounced the ball, drooled",
+            "Pun": "dribbled",
+            "sentence": "Why did the referee skid on the court? The basketball players dribbled everywhere!",
+            "id": 54
+        },
+        {
+            "pun_word": "basketball, formal dance",
+            "Pun": "ball",
+            "sentence": "Cinderella failed at basketball because she ran away from the ball.",
+            "id": 55
+        },
+        {
+            "pun_word": "journeying, walking with the ball",
+            "Pun": "travelling",
+            "sentence": "Why can’t basketball players go on holiday? That would be travelling!",
+            "id": 56
+        },
+        {
+            "pun_word": "succeed, throw the ball to a teammate",
+            "Pun": "pass",
+            "sentence": "Why did the ball hog not sit a basketball exam? They knew they wouldn’t pass!",
+            "id": 57
+        },
+        {
+            "pun_word": "spectators, cooling devices",
+            "Pun": "fans",
+            "sentence": "Why does a basketball court feel hot after the game? Because all the fans have gone home!",
+            "id": 58
+        },
+        {
+            "pun_word": "struck me, occurred to me",
+            "Pun": "hit",
+            "sentence": "I couldn’t figure out why the basketball kept getting bigger and bigger... Then it hit me.",
+            "id": 59
+        },
+        {
+            "pun_word": "slam, dip",
+            "Pun": "dunk",
+            "sentence": "Why do basketball players love cookies with a cup of tea? They love to dunk them! A sloth looks at a biscuit on a plate..",
+            "id": 60
+        },
+        {
+            "pun_word": "chosen, cleaned with a finger",
+            "Pun": "picked",
+            "sentence": "Why didn’t the nose like basketball? They never got picked for the team!",
+            "id": 61
+        },
+        {
+            "pun_word": "springy, energetic",
+            "Pun": "bouncy",
+            "sentence": "What is bouncy and spiky? A hedgehog playing basketball!",
+            "id": 62
+        },
+        {
+            "pun_word": "sketching, attracting",
+            "Pun": "drawing",
+            "sentence": "* Why did Nikola Jokic always bring a pencil to the game? Because he's great at drawing defenders!",
+            "id": 63
+        },
+        {
+            "pun_word": "transporting, leading",
+            "Pun": "carrying",
+            "sentence": "* Why did Stephen Curry bring a backpack to the game? Because he's always carrying his team!",
+            "id": 64
+        },
+        {
+            "pun_word": "ill, awesome",
+            "Pun": "sick",
+            "sentence": "*Why did Kareem Abdul-Jabbar go to the doctor? Because his hook shot was sick!",
+            "id": 65
+        },
+        {
+            "pun_word": "grudge, potato chip",
+            "Pun": "chip",
+            "sentence": "Raymond Felton had a chip on his shoulder but then he ate it.",
+            "id": 66
+        },
+        {
+            "pun_word": "geometric figures, shooting angles",
+            "Pun": "angles",
+            "sentence": "What's a basketball's favorite subject in school? Geometry – it's all about those angles!",
+            "id": 67
+        },
+        {
+            "pun_word": "woven containers, basketball shots",
+            "Pun": "baskets",
+            "sentence": "* Why did LeBron James join a craft club? He wanted to make even more baskets!",
+            "id": 68
+        },
+        {
+            "pun_word": "threw, fired a gun",
+            "Pun": "shot",
+            "sentence": "Why did the basketball player go to jail? He shot the ball.",
+            "id": 69
+        },
+        {
+            "pun_word": "idles, loaves of bread",
+            "Pun": "loafs",
+            "sentence": "How does bread relax after it's finished baking? It loafs around.",
+            "id": 70
+        },
+        {
+            "pun_word": "speckled, full of grain",
+            "Pun": "grainy",
+            "sentence": "Why does bread look so bad in photos? It’s too grainy.",
+            "id": 71
+        },
+        {
+            "pun_word": "toasted bread, finished",
+            "Pun": "toast",
+            "sentence": "Why did the aging loaf retire? His career was toast.",
+            "id": 72
+        },
+        {
+            "pun_word": "hot, toasted",
+            "Pun": "toasty",
+            "sentence": "What did the bread say to the oven? It’s getting toasty in here!",
+            "id": 73
+        },
+        {
+            "pun_word": "bread rolls, buttocks",
+            "Pun": "buns",
+            "sentence": "Why did the baker file a sexual harassment claim? People kept commenting on his hot buns!",
+            "id": 74
+        },
+        {
+            "pun_word": "ruined, toasted bread",
+            "Pun": "toast",
+            "sentence": "My friend's bakery burned down last night. Now his business is toast.",
+            "id": 75
+        },
+        {
+            "pun_word": "money, bread dough",
+            "Pun": "dough",
+            "sentence": "Why did the baker's card get declined? He didn't have enough dough!",
+            "id": 76
+        },
+        {
+            "pun_word": "dough expanded, met the challenge",
+            "Pun": "rose",
+            "sentence": "Why was the baker a great comedian? Because he always rose to the occasion.",
+            "id": 77
+        },
+        {
+            "pun_word": "old, unoriginal",
+            "Pun": "stale",
+            "sentence": "What’s the best thing about a bread puns? They never get stale.",
+            "id": 78
+        },
+        {
+            "pun_word": "lazing around, being a loaf of bread",
+            "Pun": "Loafing",
+            "sentence": "What’s a bread’s least favorite way to pass time? Loafing around all day.",
+            "id": 79
+        },
+        {
+            "pun_word": "bread mixture, money",
+            "Pun": "dough",
+            "sentence": "I used to work at a bakery, but I couldn’t make enough dough!",
+            "id": 80
+        },
+        {
+            "pun_word": "money, bread mixture",
+            "Pun": "dough",
+            "sentence": "I thought about opening a bakery once, but I knew I would have to raise a lot of dough.",
+            "id": 81
+        },
+        {
+            "pun_word": "bread roll, winning streak",
+            "Pun": "roll",
+            "sentence": "When the baker got a promotion, he said he was on a roll.",
+            "id": 82
+        },
+        {
+            "pun_word": "browned bread, doomed",
+            "Pun": "toast",
+            "sentence": "You're toast.",
+            "id": 83
+        },
+        {
+            "pun_word": "being idle, making bread loaves",
+            "Pun": "loafing",
+            "sentence": "Stop loafing around!",
+            "id": 84
+        },
+        {
+            "pun_word": "browned bread, doomed",
+            "Pun": "toast",
+            "sentence": "What did one slice of bread say to the other before the race? You're toast!",
+            "id": 85
+        },
+        {
+            "pun_word": "rotate, adapt",
+            "Pun": "roll",
+            "sentence": "Just roll with it.",
+            "id": 86
+        },
+        {
+            "pun_word": "move by rotating, behave",
+            "Pun": "roll",
+            "sentence": "This is how I roll.",
+            "id": 87
+        },
+        {
+            "pun_word": "spread butter on, flatter",
+            "Pun": "butter",
+            "sentence": "Stop trying to butter me up.",
+            "id": 88
+        },
+        {
+            "pun_word": "wheat, convention",
+            "Pun": "grain",
+            "sentence": "How do you spot a radical baker? They're always going against the grain.",
+            "id": 89
+        },
+        {
+            "pun_word": "piece, share",
+            "Pun": "slice",
+            "sentence": "Local cake factory was just robbed They took a huge slice of the profits",
+            "id": 90
+        },
+        {
+            "pun_word": "baked treats, clever people",
+            "Pun": "cookies",
+            "sentence": "Why do cakes always go to school? Because they want to be smart cookies!",
+            "id": 91
+        },
+        {
+            "pun_word": "vacillating, making waffles",
+            "Pun": "waffling",
+            "sentence": "I think every morning that I'm going to make pancakes, but I keep waffling.",
+            "id": 92
+        },
+        {
+            "pun_word": "part, fight",
+            "Pun": "piece",
+            "sentence": "You want a piece of me?",
+            "id": 93
+        },
+        {
+            "pun_word": "sugary, appealing",
+            "Pun": "sweet",
+            "sentence": "I'm no icing expert, but that cake looks pretty sweet.",
+            "id": 94
+        },
+        {
+            "pun_word": "dental restoration, cake filling",
+            "Pun": "filling",
+            "sentence": "Why did the cake go to the dentist? To get a filling.",
+            "id": 95
+        },
+        {
+            "pun_word": "cake tiers, emotional complexities",
+            "Pun": "layers",
+            "sentence": "Why did the cake go to the psychologist? Because it had too many layers.",
+            "id": 96
+        },
+        {
+            "pun_word": "filled with stuffing, full",
+            "Pun": "stuffed",
+            "sentence": "Why couldn’t the teddy bear finish his cake? – He was stuffed.",
+            "id": 97
+        },
+        {
+            "pun_word": "beating, cake batter",
+            "Pun": "battering",
+            "sentence": "Why did the cake go to the doctor? Because it had a battering.",
+            "id": 98
+        },
+        {
+            "pun_word": "beaten, submissive",
+            "Pun": "whipped",
+            "sentence": "Why did the cake break up with the frosting? Because it was too whipped.",
+            "id": 99
+        },
+        {
+            "pun_word": "not tall, insufficient",
+            "Pun": "short",
+            "sentence": "Why did the cake feel depressed? Because it was feeling a little too short for its liking.",
+            "id": 100
+        },
+        {
+            "pun_word": "turned over, lost his temper",
+            "Pun": "flipped",
+            "sentence": "Did you hear about the angry pancake? He just flipped!",
+            "id": 101
+        },
+        {
+            "pun_word": "wealthy, decadent",
+            "Pun": "rich",
+            "sentence": "Why did the burglar break into the bakery? Because he heard the cakes were rich.",
+            "id": 102
+        },
+        {
+            "pun_word": "courage, organ",
+            "Pun": "heart",
+            "sentence": "My grandfather had a heart of lion! And a lifetime ban from the zoo!",
+            "id": 103
+        },
+        {
+            "pun_word": "heart surgery, detour",
+            "Pun": "bypass",
+            "sentence": "What did the cardiologist say to the broken heart? \"Looks like you need a little bypass.\"",
+            "id": 104
+        },
+        {
+            "pun_word": "stress, blood pressure",
+            "Pun": "pressure",
+            "sentence": "How did the heart fail the test? It just couldn’t keep up with the pressure.",
+            "id": 105
+        },
+        {
+            "pun_word": "timekeeping, heartbeat regulation",
+            "Pun": "pacing",
+            "sentence": "Why was the cardiac patient always on time? Because they had great pacing.",
+            "id": 106
+        },
+        {
+            "pun_word": "rapid heartbeat, nervous excitement",
+            "Pun": "flutter",
+            "sentence": "Why was the heart embarrassed? It had a little flutter.",
+            "id": 107
+        },
+        {
+            "pun_word": "new beginning, begin beating",
+            "Pun": "start",
+            "sentence": "Why did the heart apply for a new job? It wanted a fresh start!",
+            "id": 108
+        },
+        {
+            "pun_word": "heartbeat rhythm, comic delivery",
+            "Pun": "timing",
+            "sentence": "Why do hearts make good comedians? Because they have great timing!",
+            "id": 109
+        },
+        {
+            "pun_word": "city block, heart blockage",
+            "Pun": "block",
+            "sentence": "What’s a heart’s favorite kind of party? A block party!",
+            "id": 110
+        },
+        {
+            "pun_word": "heart surgeries, emotional avoidance",
+            "Pun": "bypasses",
+            "sentence": "Why did the heart go to therapy? It was dealing with a lot of emotional bypasses.",
+            "id": 111
+        },
+        {
+            "pun_word": "feelings, organ",
+            "Pun": "heart",
+            "sentence": "What did the cardiologist say when asked for advice? \"Follow your heart, but don't forget to check your pulse!\"",
+            "id": 112
+        },
+        {
+            "pun_word": "heartbeat, musical beat",
+            "Pun": "rhythm",
+            "sentence": "Why was the cardiologist a great musician? He had good rhythm.",
+            "id": 113
+        },
+        {
+            "pun_word": "grow crops, nurture",
+            "Pun": "cultivate",
+            "sentence": "Why did the scarecrow have a heart? Because he needed one to cultivate his love.",
+            "id": 114
+        },
+        {
+            "pun_word": "excited, moved by a pump",
+            "Pun": "pumped",
+            "sentence": "You’re my sweetheart, and I’m so pumped about that.",
+            "id": 115
+        },
+        {
+            "pun_word": "overcome, pulsate",
+            "Pun": "beat",
+            "sentence": "Let’s beat the odds together",
+            "id": 116
+        },
+        {
+            "pun_word": "beating, going",
+            "Pun": "pumping",
+            "sentence": "Why do cardiologists make good friends? They always know how to keep things pumping.",
+            "id": 117
+        },
+        {
+            "pun_word": "personal distance, room",
+            "Pun": "space",
+            "sentence": "Why did the heart break up with the brain? Because it needed some space to beat!",
+            "id": 118
+        },
+        {
+            "pun_word": "cruel, without a heart",
+            "Pun": "heartless",
+            "sentence": "Why did the doctor break up with their stethoscope? It was just too heartless.",
+            "id": 119
+        },
+        {
+            "pun_word": "rodent, computer pointing device",
+            "Pun": "mouse",
+            "sentence": "Why was the cat sitting on the computer? Because it wanted to keep an eye on the mouse!",
+            "id": 120
+        },
+        {
+            "pun_word": "dropping trash, having kittens",
+            "Pun": "littering",
+            "sentence": "My cat got fined for littering.",
+            "id": 121
+        },
+        {
+            "pun_word": "tree covering, dog sound",
+            "Pun": "bark",
+            "sentence": "Cats are afraid of trees because of their bark!",
+            "id": 122
+        },
+        {
+            "pun_word": "imitator, cat that copies",
+            "Pun": "copycat",
+            "sentence": "What did the teacher say after he caught the kitten cheating? Don't be a copycat.",
+            "id": 123
+        },
+        {
+            "pun_word": "chances, lifetimes",
+            "Pun": "lives",
+            "sentence": "Why are cats so good at video games? Because they have nine lives!",
+            "id": 124
+        },
+        {
+            "pun_word": "shining, joyful",
+            "Pun": "glowing",
+            "sentence": "Rudolph’s got nothing on me - I’m glowing with holiday spirit!",
+            "id": 125
+        },
+        {
+            "pun_word": "misplaced, unable to find its way",
+            "Pun": "Lost",
+            "sentence": "What do you call a chicken at the North Pole? Lost.",
+            "id": 126
+        },
+        {
+            "pun_word": "mint-flavored, pristine",
+            "Pun": "mint",
+            "sentence": "I love when candy canes are in mint condition.",
+            "id": 127
+        },
+        {
+            "pun_word": "improve, evergreen tree",
+            "Pun": "spruce",
+            "sentence": "Christmas tree trend started because people thought it would spruce things up a bit.",
+            "id": 128
+        },
+        {
+            "pun_word": "full, filled with stuffing",
+            "Pun": "stuffed",
+            "sentence": "The Turkey wasn't hungry at Christmas because he was already stuffed.",
+            "id": 129
+        },
+        {
+            "pun_word": "hit, surpass",
+            "Pun": "beat",
+            "sentence": "Whats the best Christmas Present? A broken drum, you can't beat it.",
+            "id": 130
+        },
+        {
+            "pun_word": "balls of snow, testicles",
+            "Pun": "Snowballs",
+            "sentence": "What is the difference between snowmen and snow-women? Snowballs.",
+            "id": 131
+        },
+        {
+            "pun_word": "shining, intelligent",
+            "Pun": "bright",
+            "sentence": "All is calm, all is bright (mostly).",
+            "id": 132
+        },
+        {
+            "pun_word": "type, benevolent",
+            "Pun": "kind",
+            "sentence": "This is our kind of holiday magic.",
+            "id": 133
+        },
+        {
+            "pun_word": "expand, tree limb",
+            "Pun": "branch",
+            "sentence": "Let’s branch out this Christmas.",
+            "id": 134
+        },
+        {
+            "pun_word": "longing, pine trees",
+            "Pun": "pining",
+            "sentence": "I’m totally pining for the holidays.",
+            "id": 135
+        },
+        {
+            "pun_word": "illuminated, exciting",
+            "Pun": "lit",
+            "sentence": "This holiday season is lit!",
+            "id": 136
+        },
+        {
+            "pun_word": "improve, evergreen tree",
+            "Pun": "spruce",
+            "sentence": "Let’s spruce up the place.",
+            "id": 137
+        },
+        {
+            "pun_word": "yearn, evergreen tree",
+            "Pun": "pine",
+            "sentence": "Don’t pine over the past—live in the present!",
+            "id": 138
+        },
+        {
+            "pun_word": "cover with ice, adorn with diamonds",
+            "Pun": "Frost",
+            "sentence": "Frost yourself with holiday cheer.",
+            "id": 139
+        },
+        {
+            "pun_word": "solidify, capture",
+            "Pun": "Freeze",
+            "sentence": "Freeze the moment.",
+            "id": 140
+        },
+        {
+            "pun_word": "Relax, cold",
+            "Pun": "Chill",
+            "sentence": "Chill out - it’s the holidays!",
+            "id": 141
+        },
+        {
+            "pun_word": "back out, snowflake",
+            "Pun": "flake",
+            "sentence": "Don’t flake out on the fun.",
+            "id": 142
+        },
+        {
+            "pun_word": "throwing snowballs, growing rapidly",
+            "Pun": "snowballing",
+            "sentence": "Just snowballing with ideas.",
+            "id": 143
+        },
+        {
+            "pun_word": "piece of wood, sleep soundly",
+            "Pun": "log",
+            "sentence": "Why did the elf push his bed into the fireplace? He wanted to sleep like a log.",
+            "id": 144
+        },
+        {
+            "pun_word": "icy, Frosty the Snowman",
+            "Pun": "Frosty",
+            "sentence": "Frosty vibes only.",
+            "id": 145
+        },
+        {
+            "pun_word": "chilly, excluded",
+            "Pun": "cold",
+            "sentence": "Don’t leave me out in the cold!",
+            "id": 146
+        },
+        {
+            "pun_word": "small, young",
+            "Pun": "little",
+            "sentence": "Elves are just Santa’s little overachievers.",
+            "id": 147
+        },
+        {
+            "pun_word": "cold, trendy",
+            "Pun": "cool",
+            "sentence": "How did the hipster burn his tongue? He drank his coffee before it was cool.",
+            "id": 148
+        },
+        {
+            "pun_word": "squeezed, short of time",
+            "Pun": "pressed",
+            "sentence": "Why did the coffee bean keep checking his watch? Because he was pressed for time.",
+            "id": 149
+        },
+        {
+            "pun_word": "irritable, a man named Grumpy",
+            "Pun": "grumpy",
+            "sentence": "People ask me if I wake up grumpy in the morning. No, I say. I just bring him some coffee.",
+            "id": 150
+        },
+        {
+            "pun_word": "robbed, put in a mug",
+            "Pun": "mugged",
+            "sentence": "Coffee has a rough time in our house. It gets mugged every single morning!",
+            "id": 151
+        },
+        {
+            "pun_word": "sensible, earthbound",
+            "Pun": "grounded",
+            "sentence": "Stay grounded but keep reaching for the stars.",
+            "id": 152
+        },
+        {
+            "pun_word": "warm, attractive",
+            "Pun": "hot",
+            "sentence": "Coffee: the hot friend I wake up to every day.",
+            "id": 153
+        },
+        {
+            "pun_word": "diluted, feeble",
+            "Pun": "weak",
+            "sentence": "Don't complain about the coffee, you'll be old and weak yourself one day.",
+            "id": 154
+        },
+        {
+            "pun_word": "steeped, fully developed",
+            "Pun": "brewed",
+            "sentence": "Don't stop until you're fully brewed.",
+            "id": 155
+        },
+        {
+            "pun_word": "reasons, coffee grounds",
+            "Pun": "Grounds",
+            "sentence": "Grounds for celebration!",
+            "id": 156
+        },
+        {
+            "pun_word": "secrets, coffee beans",
+            "Pun": "beans",
+            "sentence": "My friend the barista was hiding something from me, so I told him to spill the beans.",
+            "id": 157
+        },
+        {
+            "pun_word": "attempt, blow",
+            "Pun": "shot",
+            "sentence": "Hit me with your best shot.",
+            "id": 158
+        },
+        {
+            "pun_word": "cheer up, bonus",
+            "Pun": "Perk",
+            "sentence": "Perk up and conquer!",
+            "id": 159
+        },
+        {
+            "pun_word": "coffee mixture, ideal match",
+            "Pun": "blend",
+            "sentence": "We're the perfect blend.",
+            "id": 160
+        },
+        {
+            "pun_word": "developing, making beer",
+            "Pun": "brewing",
+            "sentence": "There's trouble brewing.",
+            "id": 161
+        },
+        {
+            "pun_word": "nervous, likely to jump",
+            "Pun": "jumpy",
+            "sentence": "Why did the kangaroo stop drinking his cup of coffee? It made him too jumpy.",
+            "id": 162
+        },
+        {
+            "pun_word": "crushed, punished",
+            "Pun": "grounded",
+            "sentence": "How are coffee beans like teenagers? – They are always getting grounded.",
+            "id": 163
+        },
+        {
+            "pun_word": "espresso serving, best attack",
+            "Pun": "Shot",
+            "sentence": "What’s a coffee’s favorite karaoke song? Hit Me With your Best Shot!",
+            "id": 164
+        },
+        {
+            "pun_word": "making coffee, developing",
+            "Pun": "brewing",
+            "sentence": "Why did the coffee shop close for the day? Because a storm was brewing.",
+            "id": 165
+        },
+        {
+            "pun_word": "robbery, stealing a coffee mug",
+            "Pun": "mugging",
+            "sentence": "What’s it called when you steal someone’s coffee? A mugging!",
+            "id": 166
+        },
+        {
+            "pun_word": "requested, solicited",
+            "Pun": "asked",
+            "sentence": "What’s the difference between coffee and your opinion? I asked for coffee.",
+            "id": 167
+        },
+        {
+            "pun_word": "hot, intense",
+            "Pun": "heated",
+            "sentence": "Why should you avoid discussing coffee with sensitive people? It can be a strong, heated debate.",
+            "id": 168
+        },
+        {
+            "pun_word": "first level, crushed",
+            "Pun": "ground",
+            "sentence": "What do you call the first level of a coffee factory? The ground floor.",
+            "id": 169
+        },
+        {
+            "pun_word": "espresso serving, unfair attack",
+            "Pun": "shot",
+            "sentence": "Why should you be wary of 5-cent espresso? It’s a cheap shot.",
+            "id": 170
+        },
+        {
+            "pun_word": "routine, ground coffee",
+            "Pun": "grind",
+            "sentence": "She drank so much coffee at work, she considered it part of her daily grind.",
+            "id": 171
+        },
+        {
+            "pun_word": "finished, six-ball cricket spell",
+            "Pun": "over",
+            "sentence": "My wife just threw six cricket balls at me... \"What’s up ?\" I asked. \"It’s over\" she replied.",
+            "id": 172
+        },
+        {
+            "pun_word": "batting motion, jazz music",
+            "Pun": "Swing",
+            "sentence": "What’s a batter's favourite type of music? Swing.",
+            "id": 173
+        },
+        {
+            "pun_word": "baffled, out by stumping",
+            "Pun": "stumped",
+            "sentence": "My friend has been trying to think of a name for his shop that sells cricket equipment. But he’s stumped.",
+            "id": 174
+        },
+        {
+            "pun_word": "dish, play bowling",
+            "Pun": "bowl",
+            "sentence": "My daughter asked me if I had seen the dog bowl. I said, \"No, I didn’t even know he could.\"",
+            "id": 175
+        },
+        {
+            "pun_word": "border, cricket field edge",
+            "Pun": "boundary",
+            "sentence": "How did the infamous cricket bat smuggler finally get arrested? He was caught at the boundary!",
+            "id": 176
+        },
+        {
+            "pun_word": "dismissed, away from home",
+            "Pun": "out",
+            "sentence": "Why was the batsman's delivery left on his doorstep? He was out!",
+            "id": 177
+        },
+        {
+            "pun_word": "dismissed, baffled",
+            "Pun": "stumped",
+            "sentence": "Did you hear about the batsman who didn't understand the rules of cricket? He got to the crease and was stumped!",
+            "id": 178
+        },
+        {
+            "pun_word": "caught a ball, contracted an illness",
+            "Pun": "caught",
+            "sentence": "Why didn't the bad fielder ever take a sick-day from school? Because he never caught anything!",
+            "id": 179
+        },
+        {
+            "pun_word": "supporters, cooling devices",
+            "Pun": "fans",
+            "sentence": "Which cricket ground is the coolest? The ones full of fans!",
+            "id": 180
+        },
+        {
+            "pun_word": "goodbye, cricket extra",
+            "Pun": "Bye",
+            "sentence": "What did the wicketkeeper say to the ball as it flew past his ear? Bye!",
+            "id": 181
+        },
+        {
+            "pun_word": "births, bowled balls",
+            "Pun": "deliveries",
+            "sentence": "Why did a midwife get to open the batting? Because she could handle fast deliveries!",
+            "id": 182
+        },
+        {
+            "pun_word": "cricket line, trouser fold",
+            "Pun": "crease",
+            "sentence": "Why are cricketers smartly dressed? They know how to spot a crease!",
+            "id": 183
+        },
+        {
+            "pun_word": "field edges, limits of propriety",
+            "Pun": "boundaries",
+            "sentence": "Why are deep fielders so dignified? They know their boundaries!",
+            "id": 184
+        },
+        {
+            "pun_word": "knocked down, impressed",
+            "Pun": "bowled",
+            "sentence": "Why did the stump marry the ball? She bowled him over!",
+            "id": 185
+        },
+        {
+            "pun_word": "games, matchsticks",
+            "Pun": "matches",
+            "sentence": "Why did the cricket team need a flamethrower? Because they lost all of their matches!",
+            "id": 186
+        },
+        {
+            "pun_word": "contagious, catching balls",
+            "Pun": "catching",
+            "sentence": "Doctor, doctor! They've dropped me from the cricket team - they call me butterfingers... Don't worry, what you have is not catching!",
+            "id": 187
+        },
+        {
+            "pun_word": "dance, cricket ball",
+            "Pun": "ball",
+            "sentence": "Why couldn’t Cinderella play cricket? She always ran away from the ball!",
+            "id": 188
+        },
+        {
+            "pun_word": "flying mammal, cricket bat",
+            "Pun": "bat",
+            "sentence": "Which animal is always present in a game of cricket? A bat!",
+            "id": 189
+        },
+        {
+            "pun_word": "security guard, short-pitched ball",
+            "Pun": "bouncer",
+            "sentence": "Why did the last batter feel uncomfortable get in trouble at the nightclub? He faced a difficult bouncer.",
+            "id": 190
+        },
+        {
+            "pun_word": "dismissed, leave",
+            "Pun": "out",
+            "sentence": "While practicing in front of a mirror, what does a Cricket umpire say? \"I’ll show myself out!\"",
+            "id": 191
+        },
+        {
+            "pun_word": "leaving, lowering one's head",
+            "Pun": "ducking",
+            "sentence": "Just ducking out for lunch.",
+            "id": 192
+        },
+        {
+            "pun_word": "flying mammal, hit a ball",
+            "Pun": "bat",
+            "sentence": "Keep calm and bat on.",
+            "id": 193
+        },
+        {
+            "pun_word": "developed, captured",
+            "Pun": "Caught",
+            "sentence": "Caught feelings.",
+            "id": 194
+        },
+        {
+            "pun_word": "sprint, trip",
+            "Pun": "run",
+            "sentence": "Let’s make a quick run.",
+            "id": 195
+        },
+        {
+            "pun_word": "puzzled, cut down to a stump",
+            "Pun": "stumped",
+            "sentence": "Feeling a bit stumped today.",
+            "id": 196
+        },
+        {
+            "pun_word": "zero scores, waterfowl",
+            "Pun": "ducks",
+            "sentence": "Why did the cricketer bring bread to the match? Because he kept getting ducks.",
+            "id": 197
+        },
+        {
+            "pun_word": "fold, cricket boundary line",
+            "Pun": "crease",
+            "sentence": "Stay in your crease.",
+            "id": 198
+        },
+        {
+            "pun_word": "recovered from it, above it",
+            "Pun": "over",
+            "sentence": "I’m over it — literally.",
+            "id": 199
+        },
+        {
+            "pun_word": "obstruct, city street segment",
+            "Pun": "block",
+            "sentence": "Can’t block the good vibes today.",
+            "id": 200
+        },
+        {
+            "pun_word": "change, hanging seat",
+            "Pun": "swing",
+            "sentence": "Feeling a swing in the mood.",
+            "id": 201
+        },
+        {
+            "pun_word": "batsman, cake mixture",
+            "Pun": "batter",
+            "sentence": "The cricket team went to the bakery because they needed a good batter.",
+            "id": 202
+        },
+        {
+            "pun_word": "published, dismissed",
+            "Pun": "out",
+            "sentence": "I was going to release a book about cricket, but its not out yet!",
+            "id": 203
+        },
+        {
+            "pun_word": "cocaine, confess",
+            "Pun": "crack",
+            "sentence": "You heard about drug dealers being interrogated by the police? They do crack.",
+            "id": 204
+        },
+        {
+            "pun_word": "bordered, falsely accused",
+            "Pun": "framed",
+            "sentence": "Why did the picture go to jail? Because it was framed.",
+            "id": 205
+        },
+        {
+            "pun_word": "penalty, okay",
+            "Pun": "fine",
+            "sentence": "I got a small ticket for speeding. It's fine with me.",
+            "id": 206
+        },
+        {
+            "pun_word": "makes me laugh, gives me crack",
+            "Pun": "cracks",
+            "sentence": "My drug dealer cracks me up.",
+            "id": 207
+        },
+        {
+            "pun_word": "prison term, spoken statement",
+            "Pun": "sentence",
+            "sentence": "If a judge loves the sound of his own voice, expect a long sentence.",
+            "id": 208
+        },
+        {
+            "pun_word": "washed, undetected",
+            "Pun": "clean",
+            "sentence": "Why did the criminal take a bath before he robbed the bank? He wanted to make a clean getaway.",
+            "id": 209
+        },
+        {
+            "pun_word": "spotless, escaped uncaught",
+            "Pun": "clean",
+            "sentence": "Did you hear about the man who stole a vacuum cleaner? He got away clean.",
+            "id": 210
+        },
+        {
+            "pun_word": "apprehend, get",
+            "Pun": "catch",
+            "sentence": "Why did the policeman go to bed? Because he wanted to catch some sleep!",
+            "id": 211
+        },
+        {
+            "pun_word": "calendar months, prison time",
+            "Pun": "months",
+            "sentence": "Did you hear about the two guys who stole a calendar? They each got 6 months!",
+            "id": 212
+        },
+        {
+            "pun_word": "locate, discover their identity",
+            "Pun": "find",
+            "sentence": "Why don’t criminals ever play hide and seek? Because good luck hiding when they can’t even find themselves!",
+            "id": 213
+        },
+        {
+            "pun_word": "bargain, theft",
+            "Pun": "steal",
+            "sentence": "You're a steal... but don't get caught.",
+            "id": 214
+        },
+        {
+            "pun_word": "attractive, monetary penalty",
+            "Pun": "fine",
+            "sentence": "Total robbery — how are you this fine for free?",
+            "id": 215
+        },
+        {
+            "pun_word": "murdering, looking great in",
+            "Pun": "killing",
+            "sentence": "You belong in jail... for killing that outfit.",
+            "id": 216
+        },
+        {
+            "pun_word": "unlawful, unfairly attractive",
+            "Pun": "illegal",
+            "sentence": "That smile should be illegal.",
+            "id": 217
+        },
+        {
+            "pun_word": "robbery, stealing a coffee mug",
+            "Pun": "mugging",
+            "sentence": "Stealing someone's coffee is called mugging",
+            "id": 218
+        },
+        {
+            "pun_word": "legal rules, scientific principle",
+            "Pun": "law",
+            "sentence": "This should be against the law...",
+            "id": 219
+        },
+        {
+            "pun_word": "culpable, remorseful",
+            "Pun": "guilty",
+            "sentence": "I'm not locked up, but I’m definitely guilty.",
+            "id": 220
+        },
+        {
+            "pun_word": "prison bars, candy bars",
+            "Pun": "bars",
+            "sentence": "Behind bars — but only the good kind.",
+            "id": 221
+        },
+        {
+            "pun_word": "displaying, spending prison time",
+            "Pun": "Serving",
+            "sentence": "Serving looks, not sentences.",
+            "id": 222
+        },
+        {
+            "pun_word": "striped clothing, prison uniform",
+            "Pun": "stripes",
+            "sentence": "You’d look good in stripes... but I prefer you free.",
+            "id": 223
+        },
+        {
+            "pun_word": "attractive, stolen",
+            "Pun": "hot",
+            "sentence": "The verdict is in: guilty of being hot.",
+            "id": 224
+        },
+        {
+            "pun_word": "rejected, governed",
+            "Pun": "Overruled",
+            "sentence": "Overruled — I’m doing it anyway.",
+            "id": 225
+        },
+        {
+            "pun_word": "scheduled, reading books",
+            "Pun": "Booked",
+            "sentence": "Booked and busy. Mostly booked.",
+            "id": 226
+        },
+        {
+            "pun_word": "unclear, drawn",
+            "Pun": "sketchy",
+            "sentence": "Cartoonist found dead in home. Details are sketchy.",
+            "id": 227
+        },
+        {
+            "pun_word": "lawsuit, container",
+            "Pun": "case",
+            "sentence": "Court is in session — and you just lost the case.",
+            "id": 228
+        },
+        {
+            "pun_word": "betrayers, people who stab backs",
+            "Pun": "backstabbers",
+            "sentence": "Being friends with assassins is a bad idea. They're all backstabbers.",
+            "id": 229
+        },
+        {
+            "pun_word": "flaws, openings",
+            "Pun": "holes",
+            "sentence": "The case against a donut thief was full of holes.",
+            "id": 230
+        },
+        {
+            "pun_word": "solidified, habitual",
+            "Pun": "hardened",
+            "sentence": "A thief fell and broke his leg in wet cement. He became a hardened criminal.",
+            "id": 231
+        },
+        {
+            "pun_word": "dash, door lock",
+            "Pun": "bolt",
+            "sentence": "I bought a dog from a locksmith. As soon as I got home it made a bolt for the door.",
+            "id": 232
+        },
+        {
+            "pun_word": "seen, marked with spots",
+            "Pun": "spotted",
+            "sentence": "The Dalmatian was hiding because he didn’t want to be spotted.",
+            "id": 233
+        },
+        {
+            "pun_word": "animal shelter, unit of weight",
+            "Pun": "pound",
+            "sentence": "How do dog catchers get paid? By the pound!",
+            "id": 234
+        },
+        {
+            "pun_word": "having a litter, dumping trash",
+            "Pun": "littering",
+            "sentence": "A dog gave birth to puppies near the road and was ticketed for littering.",
+            "id": 235
+        },
+        {
+            "pun_word": "owners, master's degrees",
+            "Pun": "masters",
+            "sentence": "What do dogs do after they finish obedience school? They get their masters.",
+            "id": 236
+        },
+        {
+            "pun_word": "dot, satisfied",
+            "Pun": "spot",
+            "sentence": "What did the Dalmatian say after eating dessert? \"Man, that really hit the spot!\"",
+            "id": 237
+        },
+        {
+            "pun_word": "stout, dog breed",
+            "Pun": "Husky",
+            "sentence": "My dog’s not fat. He’s just a little Husky!",
+            "id": 238
+        },
+        {
+            "pun_word": "seen, covered in spots",
+            "Pun": "spotted",
+            "sentence": "The Dalmatian hid from people because he didn’t want to be spotted.",
+            "id": 239
+        },
+        {
+            "pun_word": "retrieving, attractive",
+            "Pun": "fetching",
+            "sentence": "Here’s to another year of fetching great moments!",
+            "id": 240
+        },
+        {
+            "pun_word": "protective pet collar, ice-cream wafer",
+            "Pun": "cone",
+            "sentence": "Hey, at least you're not wearing a cone.",
+            "id": 241
+        },
+        {
+            "pun_word": "pestering, chasing as a dog",
+            "Pun": "hounding",
+            "sentence": "Quit hounding me.",
+            "id": 242
+        },
+        {
+            "pun_word": "great time, round object",
+            "Pun": "ball",
+            "sentence": "Having a ball!",
+            "id": 243
+        },
+        {
+            "pun_word": "attractive, retrieving",
+            "Pun": "fetching",
+            "sentence": "You’re looking quite fetching today!",
+            "id": 244
+        },
+        {
+            "pun_word": "improvise, bird appendage",
+            "Pun": "wing",
+            "sentence": "Ducks make terrible comedians, they always wing it.",
+            "id": 245
+        },
+        {
+            "pun_word": "waterfowl, person",
+            "Pun": "duck",
+            "sentence": "You're just a lucky duck.",
+            "id": 246
+        },
+        {
+            "pun_word": "requirements, invoice",
+            "Pun": "bill",
+            "sentence": "I hope this fits the bill!",
+            "id": 247
+        },
+        {
+            "pun_word": "improvising, flying",
+            "Pun": "winging",
+            "sentence": "Just winging it.",
+            "id": 248
+        },
+        {
+            "pun_word": "produce, place gently",
+            "Pun": "lay",
+            "sentence": "Why do ducks lay eggs? If they dropped them, they would break.",
+            "id": 249
+        },
+        {
+            "pun_word": "duck meat, waterfowl",
+            "Pun": "duck",
+            "sentence": "When is roast duck bad for your health? When you’re the duck.",
+            "id": 250
+        },
+        {
+            "pun_word": "beak, account",
+            "Pun": "bill",
+            "sentence": "What did the duck say when it bought lipstick? Put it on my bill.",
+            "id": 251
+        },
+        {
+            "pun_word": "migrate, travel through the air",
+            "Pun": "fly",
+            "sentence": "Why do ducks fly south? Because it’s too far to walk.",
+            "id": 252
+        },
+        {
+            "pun_word": "a person's name, float up and down",
+            "Pun": "Bob",
+            "sentence": "What do you call a duck floating on a river? Bob.",
+            "id": 253
+        },
+        {
+            "pun_word": "bird appendage, improvise",
+            "Pun": "wing",
+            "sentence": "Ducks like reading instructions, they prefer to wing it.",
+            "id": 254
+        },
+        {
+            "pun_word": "invoices, beaks",
+            "Pun": "bills",
+            "sentence": "The duck got a second job because he had too many bills.",
+            "id": 255
+        },
+        {
+            "pun_word": "surpass, whisk",
+            "Pun": "beat",
+            "sentence": "A boiled egg in the morning is hard to beat.",
+            "id": 256
+        },
+        {
+            "pun_word": "break, confess",
+            "Pun": "crack",
+            "sentence": "The police spent ages questioning the egg, I think it's about to crack!",
+            "id": 257
+        },
+        {
+            "pun_word": "food wrap, tumble",
+            "Pun": "roll",
+            "sentence": "How do you make an egg roll? Give it a little push!",
+            "id": 258
+        },
+        {
+            "pun_word": "young fowl, coward",
+            "Pun": "chicken",
+            "sentence": "Why did the egg hide behind it's mum? It was a little chicken!",
+            "id": 259
+        },
+        {
+            "pun_word": "break, make laugh",
+            "Pun": "crack",
+            "sentence": "Why don't eggs tell each other jokes? They'd crack each other up!",
+            "id": 260
+        },
+        {
+            "pun_word": "climbed, cooked as scrambled eggs",
+            "Pun": "scrambled",
+            "sentence": "How did the egg get up the mountain? It scrambled up!",
+            "id": 261
+        },
+        {
+            "pun_word": "before eating, containing nothing",
+            "Pun": "empty",
+            "sentence": "How many eggs can you eat on an empty stomach? Just one, because then your stomach won’t be empty.",
+            "id": 262
+        },
+        {
+            "pun_word": "damaged, cracked open",
+            "Pun": "broken",
+            "sentence": "What can't be used until it's broken? An egg.",
+            "id": 263
+        },
+        {
+            "pun_word": "break, make laugh",
+            "Pun": "crack",
+            "sentence": "You crack me up!",
+            "id": 264
+        },
+        {
+            "pun_word": "protective covering, shyness",
+            "Pun": "shell",
+            "sentence": "Sometimes you just have to break out of your shell!",
+            "id": 265
+        },
+        {
+            "pun_word": "smile, fissure",
+            "Pun": "Crack",
+            "sentence": "Crack a smile—it looks good on you!",
+            "id": 266
+        },
+        {
+            "pun_word": "misplaced, laid wrongly",
+            "Pun": "mislaid",
+            "sentence": "Why couldn't the chicken find her eggs? Because she mislaid them.",
+            "id": 267
+        },
+        {
+            "pun_word": "got mixed and cooked, hurried away",
+            "Pun": "scrambled",
+            "sentence": "What did the egg do when it saw the frying pan? It scrambled!",
+            "id": 268
+        },
+        {
+            "pun_word": "surprised, electrocuted",
+            "Pun": "shocked",
+            "sentence": "People are usually shocked when they find out I'm not a good electrician.",
+            "id": 269
+        },
+        {
+            "pun_word": "childbirth, work",
+            "Pun": "labor",
+            "sentence": "Why are all electricians born via C-Section? Even at birth they knew how to avoid labor.",
+            "id": 270
+        },
+        {
+            "pun_word": "rotates, centers on",
+            "Pun": "revolves",
+            "sentence": "How many sparkies does it take to screw in a lightbulb? One standing still, while the whole worksite revolves around them.",
+            "id": 271
+        },
+        {
+            "pun_word": "deceased, not electrically live",
+            "Pun": "dead",
+            "sentence": "What do you call a carpenter who tries to work as an electrician? A dead carpenter.",
+            "id": 272
+        },
+        {
+            "pun_word": "surprisingly, electrically",
+            "Pun": "shockingly",
+            "sentence": "You’re shockingly amazing.",
+            "id": 273
+        },
+        {
+            "pun_word": "illuminate, make happy",
+            "Pun": "light",
+            "sentence": "You light up my life",
+            "id": 274
+        },
+        {
+            "pun_word": "exciting, electrically shocking",
+            "Pun": "electrifying",
+            "sentence": "You’re electrifying!",
+            "id": 275
+        },
+        {
+            "pun_word": "down-to-earth, not allowed to fly",
+            "Pun": "grounded",
+            "sentence": "Just another day staying grounded.",
+            "id": 276
+        },
+        {
+            "pun_word": "energized, electrically powered up",
+            "Pun": "charged",
+            "sentence": "Feeling charged and ready to go!",
+            "id": 277
+        },
+        {
+            "pun_word": "electricity, authority",
+            "Pun": "power",
+            "sentence": "I’ve got the power!",
+            "id": 278
+        },
+        {
+            "pun_word": "electrifying, offensive",
+            "Pun": "shocking",
+            "sentence": "The only thing shocking here is our sense of humor.",
+            "id": 279
+        },
+        {
+            "pun_word": "surprise, give an electric shock",
+            "Pun": "shock",
+            "sentence": "I'm an electrician, you can't shock me!",
+            "id": 280
+        },
+        {
+            "pun_word": "bankruptcy, melting",
+            "Pun": "liquidation",
+            "sentence": "My electrician friend accidentally blew the power to the ice making factory. Now they’ve gone into liquidation.",
+            "id": 281
+        },
+        {
+            "pun_word": "punished, earthed",
+            "Pun": "grounded",
+            "sentence": "My electrian son needed to conduct himself better so I grounded him.",
+            "id": 282
+        },
+        {
+            "pun_word": "stage, electrical phase",
+            "Pun": "phase",
+            "sentence": "Why is your apprentice twitching all the time? Oh, it's just a phase...",
+            "id": 283
+        },
+        {
+            "pun_word": "electrical opposition, difficulty",
+            "Pun": "resistance",
+            "sentence": "Why did the electrician take the scenic route home? He wanted to follow the least path of resistance!",
+            "id": 284
+        },
+        {
+            "pun_word": "surpass, whisk",
+            "Pun": "beat",
+            "sentence": "A boiled egg in the morning is hard to beat.",
+            "id": 285
+        },
+        {
+            "pun_word": "ruined, toasted bread",
+            "Pun": "toast",
+            "sentence": "My friend's bakery burned down last night. Now his business is toast.",
+            "id": 286
+        },
+        {
+            "pun_word": "being indecisive, making waffles",
+            "Pun": "waffling",
+            "sentence": "I think every morning that I'm going to make pancakes, but I keep waffling.",
+            "id": 287
+        },
+        {
+            "pun_word": "mint-flavored, pristine",
+            "Pun": "mint",
+            "sentence": "I love when candy canes are in mint condition.",
+            "id": 288
+        },
+        {
+            "pun_word": "cow meat, argument",
+            "Pun": "beef",
+            "sentence": "When two vegetarians are arguing, is it still considered beef?",
+            "id": 289
+        },
+        {
+            "pun_word": "cups, fools",
+            "Pun": "mugs",
+            "sentence": "Tea is for mugs.",
+            "id": 290
+        },
+        {
+            "pun_word": "peanuts, crazy",
+            "Pun": "nuts",
+            "sentence": "I went to a peanut factory last week. It was nuts!",
+            "id": 291
+        },
+        {
+            "pun_word": "buttocks, delayed",
+            "Pun": "behind",
+            "sentence": "The butcher walked backwards into the meat grinder and got a little behind in his work.",
+            "id": 292
+        },
+        {
+            "pun_word": "crazy, fruit",
+            "Pun": "bananas",
+            "sentence": "I'm bananas for you!",
+            "id": 293
+        },
+        {
+            "pun_word": "best, dairy product",
+            "Pun": "cream",
+            "sentence": "You're the cream of the crop.",
+            "id": 294
+        },
+        {
+            "pun_word": "robbing, stealing a coffee mug",
+            "Pun": "mugging",
+            "sentence": "Stealing someone's coffee is called mugging.",
+            "id": 295
+        },
+        {
+            "pun_word": "crazy, edible nuts",
+            "Pun": "nuts",
+            "sentence": "I'm nuts about you!",
+            "id": 296
+        },
+        {
+            "pun_word": "seasoning, excitement",
+            "Pun": "spice",
+            "sentence": "You're the spice of my life.",
+            "id": 297
+        },
+        {
+            "pun_word": "hot chocolate, cacao powder",
+            "Pun": "cocoa",
+            "sentence": "You're the marshmallow to my cocoa.",
+            "id": 298
+        },
+        {
+            "pun_word": "displaying style, providing food",
+            "Pun": "Serving",
+            "sentence": "\"Serving looks and cooking puns in the kitchen. 🍳\"",
+            "id": 299
+        },
+        {
+            "pun_word": "go along, sushi roll",
+            "Pun": "roll",
+            "sentence": "\"Just roll with it! 🍣 #SushiSaturday\"",
+            "id": 300
+        },
+        {
+            "pun_word": "cheese-filled, corny",
+            "Pun": "cheesy",
+            "sentence": "\"Feeling unapologetically cheesy. 🧀😁\"",
+            "id": 301
+        },
+        {
+            "pun_word": "cheers, toasted bread",
+            "Pun": "Toast",
+            "sentence": "\"Toast to the good times! 🥂🍞\"",
+            "id": 302
+        },
+        {
+            "pun_word": "gossip, beverage",
+            "Pun": "tea",
+            "sentence": "\"Spilling the tea and sipping it too. ☕️🍵\"",
+            "id": 303
+        },
+        {
+            "pun_word": "most sugary, most pleasant",
+            "Pun": "sweetest",
+            "sentence": "Man, choking on sugar seems like the sweetest way to die!",
+            "id": 304
+        },
+        {
+            "pun_word": "nervous, leaping",
+            "Pun": "jumpy",
+            "sentence": "Why don't frogs like scary movies? They are too jumpy!",
+            "id": 305
+        },
+        {
+            "pun_word": "insects, bothers",
+            "Pun": "bugs",
+            "sentence": "Why was the frog so happy? Because it eats whatever bugs it.",
+            "id": 306
+        },
+        {
+            "pun_word": "ribbit, die",
+            "Pun": "croak",
+            "sentence": "Why are frogs so good at keeping secrets? Because they never croak!",
+            "id": 307
+        },
+        {
+            "pun_word": "leaping, hastily reaching",
+            "Pun": "jumping",
+            "sentence": "What’s a frog’s biggest flaw? They’re always jumping to conclusions.",
+            "id": 308
+        },
+        {
+            "pun_word": "jump, start acting",
+            "Pun": "leap",
+            "sentence": "Let’s leap into action.",
+            "id": 309
+        },
+        {
+            "pun_word": "be successful, survive",
+            "Pun": "succeed",
+            "sentence": "If at first you don't succeed then skydiving is not for you.",
+            "id": 310
+        },
+        {
+            "pun_word": "cleaning, spreading widely",
+            "Pun": "sweeping",
+            "sentence": "There’s a new type of broom out, it’s sweeping the nation.",
+            "id": 311
+        },
+        {
+            "pun_word": "equipped with weapons, having many arms",
+            "Pun": "armed",
+            "sentence": "Why did the octopus beat the shark in a fight? Because it was well armed.",
+            "id": 312
+        },
+        {
+            "pun_word": "juggling balls, courage",
+            "Pun": "balls",
+            "sentence": "It's not that the man didn't know how to juggle, he just didn't have the balls to do it.",
+            "id": 313
+        },
+        {
+            "pun_word": "defeat, whisk",
+            "Pun": "beat",
+            "sentence": "A boiled egg in the morning is hard to beat.",
+            "id": 314
+        },
+        {
+            "pun_word": "improved, processed",
+            "Pun": "developed",
+            "sentence": "She had a photographic memory but never developed it.",
+            "id": 315
+        },
+        {
+            "pun_word": "deceased, strongly",
+            "Pun": "dead",
+            "sentence": "I put up a high-voltage electric fence around my property over the weekend, my neighbour is dead against it...",
+            "id": 316
+        },
+        {
+            "pun_word": "suitcase, argument",
+            "Pun": "case",
+            "sentence": "I hate carrying my luggage around the airport, I rest my case.",
+            "id": 317
+        },
+        {
+            "pun_word": "prison term, spoken statement",
+            "Pun": "sentence",
+            "sentence": "If a judge loves the sound of his own voice, expect a long sentence.",
+            "id": 318
+        },
+        {
+            "pun_word": "autumn, tumble",
+            "Pun": "fall",
+            "sentence": "It was a terrible summer for Humpty Dumpty... but he had a great fall.",
+            "id": 319
+        },
+        {
+            "pun_word": "dating, visually perceiving",
+            "Pun": "seeing",
+            "sentence": "I used to date a girl with a lazy eye. It turns out she was seeing someone else the whole time!",
+            "id": 320
+        },
+        {
+            "pun_word": "diarrhea, challenge",
+            "Pun": "run",
+            "sentence": "An expensive laxative will give you a run for your money.",
+            "id": 321
+        },
+        {
+            "pun_word": "having a litter, dumping trash",
+            "Pun": "littering",
+            "sentence": "A dog gave birth to puppies near the road and was ticketed for littering.",
+            "id": 322
+        },
+        {
+            "pun_word": "passing away, eager",
+            "Pun": "dying",
+            "sentence": "Why do they put fences around cementeries? Because people are dying to get in!",
+            "id": 323
+        },
+        {
+            "pun_word": "opposite of left, fine",
+            "Pun": "right",
+            "sentence": "Did you hear about the man who lost his left side? He's all right now.",
+            "id": 324
+        },
+        {
+            "pun_word": "stuck shut, kept silent",
+            "Pun": "sealed",
+            "sentence": "He didn't tell his mother that he ate some glue. His lips were sealed.",
+            "id": 325
+        },
+        {
+            "pun_word": "footwear, fired",
+            "Pun": "boot",
+            "sentence": "I used to be a shoe salesman until they gave me the boot.",
+            "id": 326
+        },
+        {
+            "pun_word": "filled with stuffing, full",
+            "Pun": "stuffed",
+            "sentence": "Why are teddy bears never hungry? They are always stuffed!",
+            "id": 327
+        },
+        {
+            "pun_word": "unclear, drawn",
+            "Pun": "sketchy",
+            "sentence": "Cartoonist found dead in home. Details are sketchy.",
+            "id": 328
+        },
+        {
+            "pun_word": "message, fishing cord",
+            "Pun": "line",
+            "sentence": "The best way to communicate with fish is to drop them a line",
+            "id": 329
+        },
+        {
+            "pun_word": "slow, slug-like",
+            "Pun": "sluggish",
+            "sentence": "I removed the shell from my racing snail to make it go faster - but it just made it more sluggish.",
+            "id": 330
+        },
+        {
+            "pun_word": "body joints, marijuana cigarettes",
+            "Pun": "joints",
+            "sentence": "My grandma told me her joints are getting weaker, so I told her to roll them tighter.",
+            "id": 331
+        },
+        {
+            "pun_word": "most sugary, most pleasant",
+            "Pun": "sweetest",
+            "sentence": "Man, choking on sugar seems like the sweetest way to die!",
+            "id": 332
+        },
+        {
+            "pun_word": "sensitive, tactile",
+            "Pun": "touchy",
+            "sentence": "I've been thinking about learning Braille, but its a bit of a touchy subject.",
+            "id": 333
+        },
+        {
+            "pun_word": "acknowledgment, outside",
+            "Pun": "out",
+            "sentence": "Shout out to people who don't know what the opposite of in is!",
+            "id": 334
+        },
+        {
+            "pun_word": "theatrical performance, wordplay",
+            "Pun": "play",
+            "sentence": "I did a theatrical performance about puns. It was a play on words.",
+            "id": 335
+        },
+        {
+            "pun_word": "water hole, interjection",
+            "Pun": "well",
+            "sentence": "You didn’t hear about the three big holes in the ground? Well, well, well.",
+            "id": 336
+        },
+        {
+            "pun_word": "fastened, made sense",
+            "Pun": "clicked",
+            "sentence": "I couldn't figure out how to put my seatbelt on, but then it clicked.",
+            "id": 337
+        },
+        {
+            "pun_word": "financial contribution, contribution of water",
+            "Pun": "donation",
+            "sentence": "Today a man knocked on my door and asked for a small donation towards the local swimming pool, so I gave him a glass of water.",
+            "id": 338
+        },
+        {
+            "pun_word": "buttocks, delayed",
+            "Pun": "behind",
+            "sentence": "The butcher walked backwards into the meat grinder and got a little behind in his work.",
+            "id": 339
+        },
+        {
+            "pun_word": "begin, jump-start an engine",
+            "Pun": "start",
+            "sentence": "A jumper cable walks into a bar. The bartender says, I'll serve you, but don't start anything",
+            "id": 340
+        },
+        {
+            "pun_word": "synonym dictionary, dinosaur",
+            "Pun": "Thesaurus",
+            "sentence": "What do you call a dinosaur with an extensive vocabulary? A Thesaurus.",
+            "id": 341
+        },
+        {
+            "pun_word": "not dirty, addiction-free",
+            "Pun": "clean",
+            "sentence": "I was addicted to soap... I'm clean now.",
+            "id": 342
+        },
+        {
+            "pun_word": "enthusiasm, money earned",
+            "Pun": "interest",
+            "sentence": "I used to be a banker, but I lost interest.",
+            "id": 343
+        },
+        {
+            "pun_word": "perceive visually, understand",
+            "Pun": "see",
+            "sentence": "Stop with the blind jokes...I dont see the point.",
+            "id": 344
+        },
+        {
+            "pun_word": "posterior torso, restraining",
+            "Pun": "back",
+            "sentence": "I don't think I need a spine. It's holding me back.",
+            "id": 345
+        },
+        {
+            "pun_word": "dish, responsibilities",
+            "Pun": "plate",
+            "sentence": "My friends say I'm getting fatter. In my defence I've had a lot on my plate recently.",
+            "id": 346
+        },
+        {
+            "pun_word": "wedding party, signal reception",
+            "Pun": "reception",
+            "sentence": "Two antennas met on a roof, fell in love and got married. The ceremony wasn't much, but the reception was excellent.",
+            "id": 347
+        },
+        {
+            "pun_word": "above, overcame",
+            "Pun": "over",
+            "sentence": "I used to have a fear of hurdles, but I got over it.",
+            "id": 348
+        },
+        {
+            "pun_word": "useful, hand-related",
+            "Pun": "handy",
+            "sentence": "I'm glad I know sign language - it's pretty handy.",
+            "id": 349
+        },
+        {
+            "pun_word": "piece of land, storyline",
+            "Pun": "plot",
+            "sentence": "As I suspected, somebody has been added soil to my garden. The plot thickens.",
+            "id": 350
+        },
+        {
+            "pun_word": "attempt, drink of tequila",
+            "Pun": "shot",
+            "sentence": "Tequila may not fix your life but its worth a shot.",
+            "id": 351
+        },
+        {
+            "pun_word": "certain, fastened in a cover",
+            "Pun": "bound",
+            "sentence": "I'm reading a book about teleportation. It's bound to take me places.",
+            "id": 352
+        },
+        {
+            "pun_word": "excavating, stubbornly resisting",
+            "Pun": "digging",
+            "sentence": "I told my wife that what she is wearing is inappropriate for gardening. But she's digging in her heels.",
+            "id": 353
+        },
+        {
+            "pun_word": "garden bed, storyline",
+            "Pun": "plot",
+            "sentence": "I read a novel about a guy who had a small garden. Not much of a plot.",
+            "id": 354
+        },
+        {
+            "pun_word": "cheering, growing roots",
+            "Pun": "rooting",
+            "sentence": "I told my plants I love them, now they’re rooting for me.",
+            "id": 355
+        },
+        {
+            "pun_word": "living organism, power station",
+            "Pun": "plant",
+            "sentence": "I planted a light bulb, I am hoping to grow a power plant.",
+            "id": 356
+        },
+        {
+            "pun_word": "crush, gourd",
+            "Pun": "Squash",
+            "sentence": "Squash your fears",
+            "id": 357
+        },
+        {
+            "pun_word": "difficult situation, pickled cucumber",
+            "Pun": "pickle",
+            "sentence": "You’ve got me in a real pickle",
+            "id": 358
+        },
+        {
+            "pun_word": "deceased, strongly opposed",
+            "Pun": "dead",
+            "sentence": "I put an electric fence around my garden. My neighbour is dead against it",
+            "id": 359
+        },
+        {
+            "pun_word": "condiment, getting dressed",
+            "Pun": "dressing",
+            "sentence": "Why was the lettuce embarrassed?Because it saw the salad dressing!",
+            "id": 360
+        },
+        {
+            "pun_word": "flowering, complete",
+            "Pun": "blooming",
+            "sentence": "What do you call a garden that’s a total mess? A blooming disaster.",
+            "id": 361
+        },
+        {
+            "pun_word": "baffled, cut down to a stump",
+            "Pun": "Stumped",
+            "sentence": "What do you call a tree that's stuck on a maths problem? Stumped.",
+            "id": 362
+        },
+        {
+            "pun_word": "allotment, storyline",
+            "Pun": "plot",
+            "sentence": "Yet again, someone has added more soil to my allotment. The plot thickens...",
+            "id": 363
+        },
+        {
+            "pun_word": "arugula, spacecraft",
+            "Pun": "Rocket",
+            "sentence": "Why does Elton John not like Iceburg lettuce? Because he is more of a Rocket Man.",
+            "id": 364
+        },
+        {
+            "pun_word": "good intentions, water hole",
+            "Pun": "well",
+            "sentence": "A friend dug a hole in the garden and filled it with water. I think he meant well.",
+            "id": 365
+        },
+        {
+            "pun_word": "supporting, growing roots",
+            "Pun": "rooting",
+            "sentence": "Why are plants bad cheerleaders? Because they're only rooting for themselves.",
+            "id": 366
+        },
+        {
+            "pun_word": "grass leaves, knives",
+            "Pun": "blades",
+            "sentence": "Why is grass so dangerous? Because it's full of blades.",
+            "id": 367
+        },
+        {
+            "pun_word": "food dispenser, food source",
+            "Pun": "feeder",
+            "sentence": "I have a bird feeder in the garden. It also works as a cat feeder.",
+            "id": 368
+        },
+        {
+            "pun_word": "shell-less snail, lazy person",
+            "Pun": "slug",
+            "sentence": "What do you call a homeless snail? A slug.",
+            "id": 369
+        },
+        {
+            "pun_word": "flower bud, friend",
+            "Pun": "bud",
+            "sentence": "What did the big flower say to the little flower? Whats up bud!",
+            "id": 370
+        },
+        {
+            "pun_word": "signed out, cut down into logs",
+            "Pun": "logged",
+            "sentence": "Why don't trees use social media? They’re afraid of being logged out.",
+            "id": 371
+        },
+        {
+            "pun_word": "preserved cucumber, difficult situation",
+            "Pun": "pickle",
+            "sentence": "Why was the cucumber mad? It was in a pickle.",
+            "id": 372
+        },
+        {
+            "pun_word": "scheming, occupying garden plots",
+            "Pun": "Plotting",
+            "sentence": "Beware: The Plants Are Plotting!",
+            "id": 373
+        },
+        {
+            "pun_word": "tumbling, becoming enamored",
+            "Pun": "Falling",
+            "sentence": "Beware: High Risk of Falling in Love with Plants!",
+            "id": 374
+        },
+        {
+            "pun_word": "unwanted plants, marijuana",
+            "Pun": "Weed",
+            "sentence": "Caution: You’re About to Enter the ‘Weed’ Zone!",
+            "id": 375
+        },
+        {
+            "pun_word": "block sunlight, criticize",
+            "Pun": "Shade",
+            "sentence": "Warning: Photosynthesis in Progress — Do Not Shade!",
+            "id": 376
+        },
+        {
+            "pun_word": "carrying weapons, thorn-bearing",
+            "Pun": "Armed",
+            "sentence": "Warning: Plants May Be Armed (with Thorns!)",
+            "id": 377
+        },
+        {
+            "pun_word": "golf clubs, forest",
+            "Pun": "woods",
+            "sentence": "My friend just collapsed into a display of golf clubs... Paramedics are doing what they can but he’s not out of the woods yet!",
+            "id": 378
+        },
+        {
+            "pun_word": "hit, make crazy",
+            "Pun": "drive",
+            "sentence": "What did the golf ball say to the club? You drive me crazy!",
+            "id": 379
+        },
+        {
+            "pun_word": "curving golf shot, piece of cake",
+            "Pun": "slice",
+            "sentence": "Why did the golfer take up baking? He wanted to master the perfect slice.",
+            "id": 380
+        },
+        {
+            "pun_word": "vegetables, putting greens",
+            "Pun": "greens",
+            "sentence": "What does a golfer’s diet consist of? A lot of greens and water.",
+            "id": 381
+        },
+        {
+            "pun_word": "golf stick, group",
+            "Pun": "club",
+            "sentence": "Bad at golf? Join the club.",
+            "id": 382
+        },
+        {
+            "pun_word": "difficult, with force",
+            "Pun": "hard",
+            "sentence": "Golf is an easy game. It’s just hard to play.",
+            "id": 383
+        },
+        {
+            "pun_word": "golf stroke, jazz music",
+            "Pun": "Swing",
+            "sentence": "What’s a golfer’s favorite type of music? Swing.",
+            "id": 384
+        },
+        {
+            "pun_word": "in a relationship, dedicated",
+            "Pun": "committed",
+            "sentence": "Relationship status: committed to my swing.",
+            "id": 385
+        },
+        {
+            "pun_word": "operating a vehicle, making crazy",
+            "Pun": "driving",
+            "sentence": "You're driving me crazy.",
+            "id": 386
+        },
+        {
+            "pun_word": "moving back and forth, lively",
+            "Pun": "Swinging",
+            "sentence": "Swinging to success",
+            "id": 387
+        },
+        {
+            "pun_word": "crouch, waterfowl",
+            "Pun": "duck",
+            "sentence": "My golf game is so bad, even the trees duck when I swing!",
+            "id": 388
+        },
+        {
+            "pun_word": "short golf shot, work gradually",
+            "Pun": "chip",
+            "sentence": "Golfers say the key to a good game is to chip away at it!",
+            "id": 389
+        },
+        {
+            "pun_word": "putter, social organization",
+            "Pun": "club",
+            "sentence": "After missing a putt: \"well at least you were using the right club.\"",
+            "id": 390
+        },
+        {
+            "pun_word": "sports ball, celestial body",
+            "Pun": "ball",
+            "sentence": "After a sky ball: \"NASA just called. They want their ball back.\"",
+            "id": 391
+        },
+        {
+            "pun_word": "put in a picture frame, falsely incriminate",
+            "Pun": "frame",
+            "sentence": "After a chunked wedge: \"Nice divot. You should frame that.\"",
+            "id": 392
+        },
+        {
+            "pun_word": "putting surface, green color",
+            "Pun": "green",
+            "sentence": "After racing it past the hole: \"Nice putt... if the hole was on the next green.\"",
+            "id": 393
+        },
+        {
+            "pun_word": "golf course, route",
+            "Pun": "course",
+            "sentence": "Why don’t golfers ever get lost? They always follow the course.",
+            "id": 394
+        },
+        {
+            "pun_word": "misfortune, success",
+            "Pun": "luck",
+            "sentence": "After an unlucky bounce: \"If it weren’t for bad luck, you’d have no luck at all.\"",
+            "id": 395
+        },
+        {
+            "pun_word": "extra, to save/avoid using",
+            "Pun": "spare",
+            "sentence": "How can you tell a golfer is really bad? He always has a spare scorecard.",
+            "id": 396
+        },
+        {
+            "pun_word": "below par, beneath",
+            "Pun": "under",
+            "sentence": "I shot one under at golf today. One under a tree, one under a bush, and one under the water.",
+            "id": 397
+        },
+        {
+            "pun_word": "bad, outside fair territory",
+            "Pun": "foul",
+            "sentence": "Golf is harder than baseball because you still have to play your foul balls.",
+            "id": 398
+        },
+        {
+            "pun_word": "viewing, keeping watch",
+            "Pun": "watching",
+            "sentence": "Why do golf announcers whisper? Because they don’t want to wake up the people watching.",
+            "id": 399
+        },
+        {
+            "pun_word": "utilized, exploited",
+            "Pun": "used",
+            "sentence": "Why did the golf ball break up with the tee? It felt like it was being used.",
+            "id": 400
+        },
+        {
+            "pun_word": "elevation, skill standard",
+            "Pun": "level",
+            "sentence": "Why did the golfer bring a ladder to the course? To get to a higher level of play.",
+            "id": 401
+        },
+        {
+            "pun_word": "batting, moving from branches",
+            "Pun": "swinging",
+            "sentence": "Why are monkeys good at baseball? Because they’re great at swinging!",
+            "id": 402
+        },
+        {
+            "pun_word": "pubs, playground rails",
+            "Pun": "bars",
+            "sentence": "Where do monkeys go to grab a beer? The monkey bars!",
+            "id": 403
+        },
+        {
+            "pun_word": "tree limb, office division",
+            "Pun": "branch",
+            "sentence": "What do you call a monkey in a tree? A branch manager!",
+            "id": 404
+        },
+        {
+            "pun_word": "yellow fruit, crazy",
+            "Pun": "bananas",
+            "sentence": "The lead singer monkey always goes bananas during his performance.",
+            "id": 405
+        },
+        {
+            "pun_word": "persevere, suspend",
+            "Pun": "hang",
+            "sentence": "Just hang in there, you'll love this!",
+            "id": 406
+        },
+        {
+            "pun_word": "stop by, sway back and forth",
+            "Pun": "swing",
+            "sentence": "I'm going to swing by later.",
+            "id": 407
+        },
+        {
+            "pun_word": "crazy, fruits",
+            "Pun": "bananas",
+            "sentence": "That idea is bananas, but I love it!",
+            "id": 408
+        },
+        {
+            "pun_word": "fooling around, acting like a monkey",
+            "Pun": "monkeying",
+            "sentence": "Stop monkeying around and get back to work!",
+            "id": 409
+        },
+        {
+            "pun_word": "crazy, fruit",
+            "Pun": "bananas",
+            "sentence": "I'm bananas about that new place; the food is incredible!",
+            "id": 410
+        },
+        {
+            "pun_word": "primate, crazy",
+            "Pun": "ape",
+            "sentence": "Going ape over this!",
+            "id": 411
+        },
+        {
+            "pun_word": "start, move back and forth",
+            "Pun": "swing",
+            "sentence": "Time to swing into action.",
+            "id": 412
+        },
+        {
+            "pun_word": "crazy, tropical fruits",
+            "Pun": "bananas",
+            "sentence": "You're driving me bananas with all those questions!",
+            "id": 413
+        },
+        {
+            "pun_word": "drop by, move back and forth",
+            "Pun": "Swing",
+            "sentence": "Swing by anytime for more fun.",
+            "id": 414
+        },
+        {
+            "pun_word": "fooling around, acting like monkeys",
+            "Pun": "monkeying",
+            "sentence": "No more monkeying around!",
+            "id": 415
+        },
+        {
+            "pun_word": "crazy, yellow fruit",
+            "Pun": "bananas",
+            "sentence": "Totally bananas.",
+            "id": 416
+        },
+        {
+            "pun_word": "primate, fool around",
+            "Pun": "monkey",
+            "sentence": "It's a jungle out there, monkey around wisely!",
+            "id": 417
+        },
+        {
+            "pun_word": "dessert, ran away",
+            "Pun": "split",
+            "sentence": "Why did the banana split? It saw a monkey coming.",
+            "id": 418
+        },
+        {
+            "pun_word": "name, shout to",
+            "Pun": "call",
+            "sentence": "What do you call a monkey with a banana in each ear? Anything you like—he can't hear you!",
+            "id": 419
+        },
+        {
+            "pun_word": "lengthy, soon",
+            "Pun": "long",
+            "sentence": "What did the monkey say when he caught his tail in the door? It won’t be long now!",
+            "id": 420
+        },
+        {
+            "pun_word": "car storage compartment, tree trunk",
+            "Pun": "trunk",
+            "sentence": "What’s a monkey’s favorite part of a car? The trunk!",
+            "id": 421
+        },
+        {
+            "pun_word": "legal rules, natural rules",
+            "Pun": "law",
+            "sentence": "What does a monkey lawyer study? The law of the jungle.",
+            "id": 422
+        },
+        {
+            "pun_word": "stumbling, hallucinating",
+            "Pun": "tripping",
+            "sentence": "Our local woods are full of mushrooms right now. I’m always tripping on them.",
+            "id": 423
+        },
+        {
+            "pun_word": "mushroom top, hat",
+            "Pun": "cap",
+            "sentence": "What did the mycologist tell the problem-solving mushroom? Put on your thinking cap!",
+            "id": 424
+        },
+        {
+            "pun_word": "stumble, hallucinate",
+            "Pun": "trip",
+            "sentence": "What did the mushroom say to its clumsy friend? Don’t trip!",
+            "id": 425
+        },
+        {
+            "pun_word": "distinguish, determine",
+            "Pun": "tell",
+            "sentence": "How do you tell poisonous mushrooms apart from the edible ones? You give them to someone else to eat first.",
+            "id": 426
+        },
+        {
+            "pun_word": "hallucinating, stumbling",
+            "Pun": "tripping",
+            "sentence": "How did the magic mushroom become a successful comedian? It always had the crowd tripping with laughter!",
+            "id": 427
+        },
+        {
+            "pun_word": "electronic dance music, hypnotic state",
+            "Pun": "Trance",
+            "sentence": "What’s a magic mushroom’s favorite type of music? Trance.",
+            "id": 428
+        },
+        {
+            "pun_word": "more stylish, colder",
+            "Pun": "cooler",
+            "sentence": "Oasis tried a reunion tour in Antarctica... But they split again after a fight over who was cooler.",
+            "id": 429
+        },
+        {
+            "pun_word": "pub, musical measure",
+            "Pun": "bar",
+            "sentence": "Noel Gallagher walked into a bar... Then Liam walked in and said - Copying me again, are ya?",
+            "id": 430
+        },
+        {
+            "pun_word": "lush garden refuge, rock band",
+            "Pun": "Oasis",
+            "sentence": "Why did Liam start gardening? Because even he can’t argue with a proper Oasis.",
+            "id": 431
+        },
+        {
+            "pun_word": "make a joint, go along with it",
+            "Pun": "Roll",
+            "sentence": "What does Noel do with weed? Roll with it.",
+            "id": 432
+        },
+        {
+            "pun_word": "having in hand, concealing",
+            "Pun": "holding",
+            "sentence": "Why did Liam Gallagher refuse to play cards? Because he always thought Noel was holding something back.",
+            "id": 433
+        },
+        {
+            "pun_word": "Oasis song, landmark wall",
+            "Pun": "Wonderwall",
+            "sentence": "What do you get when you cross Oasis with a GPS? Turn left at Wonderwall.",
+            "id": 434
+        },
+        {
+            "pun_word": "absence of war, harmony between bandmates",
+            "Pun": "peace",
+            "sentence": "Why didn’t Oasis ever win a Nobel Prize? Because peace was never really their thing.",
+            "id": 435
+        },
+        {
+            "pun_word": "perhaps, Wonderwall lyric",
+            "Pun": "maybe",
+            "sentence": "My wife told me to stop singing Wonderwall... I said maybe",
+            "id": 436
+        },
+        {
+            "pun_word": "persons, populate",
+            "Pun": "people",
+            "sentence": "All the people, so many people...",
+            "id": 437
+        },
+        {
+            "pun_word": "rock band, desert watering place",
+            "Pun": "Oasis",
+            "sentence": "Oasis on stage, tears in my eyes.",
+            "id": 438
+        },
+        {
+            "pun_word": "arrives, strikes",
+            "Pun": "hits",
+            "sentence": "Living forever (until Monday hits).",
+            "id": 439
+        },
+        {
+            "pun_word": "quintessential, mountain summit",
+            "Pun": "Peak",
+            "sentence": "Sang every word. Sobbed through half. Peak Britpop pilgrimage.",
+            "id": 440
+        },
+        {
+            "pun_word": "pack of cards, ship floor",
+            "Pun": "deck",
+            "sentence": "Nobody wanted to play cards with the pirate because he was standing on the deck!",
+            "id": 441
+        },
+        {
+            "pun_word": "liquor, strange",
+            "Pun": "rum",
+            "sentence": "Yo-ho-ho and a bottle of rum, because life's an adventure!",
+            "id": 442
+        },
+        {
+            "pun_word": "addicted, having a hook",
+            "Pun": "hooked",
+            "sentence": "I'm hooked on this pirate life!",
+            "id": 443
+        },
+        {
+            "pun_word": "treasure, buttocks",
+            "Pun": "booty",
+            "sentence": "Just a pirate lookin' for some 'booty'!",
+            "id": 444
+        },
+        {
+            "pun_word": "ship commanders, people in control",
+            "Pun": "captains",
+            "sentence": "Life's a shipwreck, but we're the captains of our fate!",
+            "id": 445
+        },
+        {
+            "pun_word": "opinion, written work",
+            "Pun": "book",
+            "sentence": "Every day is 'Talk Like a Pirate' day in my book!",
+            "id": 446
+        },
+        {
+            "pun_word": "briny, resentful",
+            "Pun": "salty",
+            "sentence": "Pirate vibes and salty tides!",
+            "id": 447
+        },
+        {
+            "pun_word": "core exercise, wooden board",
+            "Pun": "plank",
+            "sentence": "What's a pirate's favorite type of exercise? The plank!",
+            "id": 448
+        },
+        {
+            "pun_word": "tremble, splinter",
+            "Pun": "Shiver",
+            "sentence": "What do pirates say when they're cold? 'Shiver me timbers!'",
+            "id": 449
+        },
+        {
+            "pun_word": "fish species, sword-wielding fish",
+            "Pun": "swordfish",
+            "sentence": "What's a pirate's favorite kind of fish? A swordfish!",
+            "id": 450
+        },
+        {
+            "pun_word": "illegal downloading, sea robbery",
+            "Pun": "piracy",
+            "sentence": "Why do pirates love to download free music? It’s piracy.",
+            "id": 451
+        },
+        {
+            "pun_word": "alphabet character, written message",
+            "Pun": "letter",
+            "sentence": "What's a pirate's least favorite letter? Dear Sir/Madam, your taxes are overdue...",
+            "id": 452
+        },
+        {
+            "pun_word": "addicted, fitted with a hook",
+            "Pun": "hooked",
+            "sentence": "Why is pirating so addictive? They say once you lose your first hand, you get hooked!",
+            "id": 453
+        },
+        {
+            "pun_word": "nicotine patch, eye patch",
+            "Pun": "patch",
+            "sentence": "The pirate stop smoking by using the patch!",
+            "id": 454
+        },
+        {
+            "pun_word": "rugby goal kicks, religious conversions",
+            "Pun": "conversions",
+            "sentence": "A priest I know has taken up rugby. He’s scored a few tries but hasn’t made any conversions yet.",
+            "id": 455
+        },
+        {
+            "pun_word": "tie, sketch",
+            "Pun": "draw",
+            "sentence": "The Pencil Rugby Club played the Pen Rugby Club recently, it ended up as a draw!",
+            "id": 456
+        },
+        {
+            "pun_word": "drooling, moving the ball along the field",
+            "Pun": "dribbling",
+            "sentence": "Why was the rugby field so wet? Because the players kept dribbling!",
+            "id": 457
+        },
+        {
+            "pun_word": "server, one who waits",
+            "Pun": "Waiter",
+            "sentence": "What do you call an Irishman holding a bottle of champagne after the Rugby World Cup Final? The Waiter.",
+            "id": 458
+        },
+        {
+            "pun_word": "tackle contest, emotional collapse",
+            "Pun": "breakdown",
+            "sentence": "Your favourite sport says a lot about your life. For example: rugby has a breakdown every ten seconds, and so do I.",
+            "id": 459
+        },
+        {
+            "pun_word": "press, make contact with",
+            "Pun": "touch",
+            "sentence": "A rugby player goes to the physio and says “it hurts when I touch my arm, my chest and my leg.” The physio says, “You’ve broken your finger”.",
+            "id": 460
+        },
+        {
+            "pun_word": "rugby ball, formal dance",
+            "Pun": "ball",
+            "sentence": "Why couldn't Cindarella play rugby? She kept running away from the ball!",
+            "id": 461
+        },
+        {
+            "pun_word": "air, ambience",
+            "Pun": "atmosphere",
+            "sentence": "Rugby in space will never take off. There's just no atmosphere!",
+            "id": 462
+        },
+        {
+            "pun_word": "supporters, cooling devices",
+            "Pun": "fans",
+            "sentence": "How do rugby players stay cool during a game? They stand near the fans!",
+            "id": 463
+        },
+        {
+            "pun_word": "team gathering, crowd together for warmth",
+            "Pun": "huddle",
+            "sentence": "How do rugby players stay warm in winter? They huddle!",
+            "id": 464
+        },
+        {
+            "pun_word": "objective, scoring target",
+            "Pun": "goal",
+            "sentence": "Keep your head in the game and your eyes on the goal!",
+            "id": 465
+        },
+        {
+            "pun_word": "subtle distinction, boundary",
+            "Pun": "line",
+            "sentence": "There’s a fine line between success and failure in international rugby. It’s called Hadrian’s wall.",
+            "id": 466
+        },
+        {
+            "pun_word": "attempted, scored a try",
+            "Pun": "tried",
+            "sentence": "I broke my collarbone playing rugby, at least I tried.",
+            "id": 467
+        },
+        {
+            "pun_word": "sport, insect",
+            "Pun": "cricket",
+            "sentence": "Grasshoppers don't watch rugby, they prefer cricket.",
+            "id": 468
+        },
+        {
+            "pun_word": "attempt, rugby score",
+            "Pun": "try",
+            "sentence": "I had a go at rugby the other day, I thought I was doing really well... But everyone just kept saying \"nice try\"!",
+            "id": 469
+        },
+        {
+            "pun_word": "sweater, leaper",
+            "Pun": "jumper",
+            "sentence": "What do you get when you cross a sheep and a kangaroo? A woolly jumper!",
+            "id": 470
+        },
+        {
+            "pun_word": "sheep’s fleece, deception",
+            "Pun": "wool",
+            "sentence": "Don’t pull the wool over my eyes.",
+            "id": 471
+        },
+        {
+            "pun_word": "embarrassed, like a sheep",
+            "Pun": "sheepish",
+            "sentence": "I’m feeling a bit sheepish.",
+            "id": 472
+        },
+        {
+            "pun_word": "stubborn, having strong heads",
+            "Pun": "headstrong",
+            "sentence": "Rams can be quite headstrong.",
+            "id": 473
+        },
+        {
+            "pun_word": "sky vapor mass, legless fluffy sheep",
+            "Pun": "cloud",
+            "sentence": "What’s a sheep without any legs? A cloud.",
+            "id": 474
+        },
+        {
+            "pun_word": "shorn, cheated",
+            "Pun": "fleeced",
+            "sentence": "The lamb called the police as he had been fleeced.",
+            "id": 475
+        },
+        {
+            "pun_word": "crashing into, butting with horns",
+            "Pun": "ramming",
+            "sentence": "Why did the careless sheep get arrested? For ramming into a police car.",
+            "id": 476
+        },
+        {
+            "pun_word": "the number 9, the boxing referee’s count",
+            "Pun": "nine",
+            "sentence": "A retired boxer goes to see his doctor because he’s having trouble sleeping. “Have you tried counting sheep?” the doctor asks. “I tried,” the boxer explains, “but every time I get to the number nine I stand up.”",
+            "id": 477
+        },
+        {
+            "pun_word": "surprised, electrocuted",
+            "Pun": "shocked",
+            "sentence": "When I found out that my microwave wasn't waterproof, I was shocked.",
+            "id": 478
+        },
+        {
+            "pun_word": "buttocks, delayed",
+            "Pun": "behind",
+            "sentence": "The butcher walked backwards into the meat grinder and got a little behind in his work.",
+            "id": 479
+        },
+        {
+            "pun_word": "students, eye centers",
+            "Pun": "pupils",
+            "sentence": "What did the cross-eyed teacher say? I can't control my pupils!",
+            "id": 480
+        },
+        {
+            "pun_word": "invincible, unable to be halted",
+            "Pun": "unstoppable",
+            "sentence": "If it wasn't for physics, I'd be unstoppable.",
+            "id": 481
+        },
+        {
+            "pun_word": "perceive visually, understand",
+            "Pun": "see",
+            "sentence": "Stop with the blind jokes... I dont see the point.",
+            "id": 482
+        },
+        {
+            "pun_word": "put in a frame, falsely accused",
+            "Pun": "framed",
+            "sentence": "Why did the picture go to jail? Because it was framed.",
+            "id": 483
+        },
+        {
+            "pun_word": "learn about, perceive sound",
+            "Pun": "hear",
+            "sentence": "Did you hear about the deaf guy who got a speeding ticket? Neither did he!",
+            "id": 484
+        },
+        {
+            "pun_word": "pub, counter",
+            "Pun": "bar",
+            "sentence": "A blind man walked into a bar. Then a table, then a chair.",
+            "id": 485
+        },
+        {
+            "pun_word": "tap dance, faucet",
+            "Pun": "tap",
+            "sentence": "I used to be a tap dancer until I fell in the sink.",
+            "id": 486
+        },
+        {
+            "pun_word": "struck, occurred to me",
+            "Pun": "hit",
+            "sentence": "I wondered why the baseball was getting bigger, then it hit me.",
+            "id": 487
+        },
+        {
+            "pun_word": "trapped, unable to think of one",
+            "Pun": "stuck",
+            "sentence": "I was trying to make a pun about escaping quicksand but I'm stuck.",
+            "id": 488
+        },
+        {
+            "pun_word": "without a point, meaningless",
+            "Pun": "pointless",
+            "sentence": "Broken pencils are pointless.",
+            "id": 489
+        },
+        {
+            "pun_word": "suitcase, argument",
+            "Pun": "case",
+            "sentence": "I hate carrying my luggage around the airport, i rest my case.",
+            "id": 490
+        },
+        {
+            "pun_word": "matter, count numbers",
+            "Pun": "count",
+            "sentence": "Make the little things count. Teach midgets math!",
+            "id": 491
+        },
+        {
+            "pun_word": "profound, far down",
+            "Pun": "deep",
+            "sentence": "I dig, you dig, we dig, he dig, she dig, they dig... It's not a beautiful poem but it's very deep.",
+            "id": 492
+        },
+        {
+            "pun_word": "tolerate, be upright",
+            "Pun": "stand",
+            "sentence": "I can't stand sitting.",
+            "id": 493
+        },
+        {
+            "pun_word": "tally, calculate",
+            "Pun": "count",
+            "sentence": "I can't count how many times I failed maths at school.",
+            "id": 494
+        },
+        {
+            "pun_word": "deceased, strongly opposed",
+            "Pun": "dead",
+            "sentence": "I put up a high-voltage electric fence around my property over the weekend, my neighbour is dead against it",
+            "id": 495
+        },
+        {
+            "pun_word": "car windows, Microsoft Windows",
+            "Pun": "Windows",
+            "sentence": "If Apple made a car, would it have Windows?",
+            "id": 496
+        },
+        {
+            "pun_word": "purpose, tip",
+            "Pun": "point",
+            "sentence": "Pencils could be made with erasers on both ends, but what would be the point?",
+            "id": 497
+        },
+        {
+            "pun_word": "brushstrokes, cerebrovascular accidents",
+            "Pun": "strokes",
+            "sentence": "The painter was hospitalized due to too many strokes.",
+            "id": 498
+        },
+        {
+            "pun_word": "affection, zero",
+            "Pun": "Love",
+            "sentence": "Tennis players can never find happiness. Love means nothing to them.",
+            "id": 499
+        },
+        {
+            "pun_word": "be successful, survive",
+            "Pun": "succeed",
+            "sentence": "If at first you don't succeed then skydiving is not for you.",
+            "id": 500
+        },
+        {
+            "pun_word": "peanuts, crazy",
+            "Pun": "nuts",
+            "sentence": "I went to a peanut factory last week. It was nuts!",
+            "id": 501
+        },
+        {
+            "pun_word": "garbage, bad",
+            "Pun": "rubbish",
+            "sentence": "Garbage collectors are rubbish drivers!",
+            "id": 502
+        },
+        {
+            "pun_word": "home plate, residence",
+            "Pun": "home",
+            "sentence": "Why do orphans make terrible baseball players? They don't know where the home is!",
+            "id": 503
+        },
+        {
+            "pun_word": "frightening, cooling",
+            "Pun": "chilling",
+            "sentence": "The tale of the haunted refrigerator was chilling.",
+            "id": 504
+        },
+        {
+            "pun_word": "zero, no help",
+            "Pun": "nothing",
+            "sentence": "To the guy who invented zero, thanks for nothing.",
+            "id": 505
+        },
+        {
+            "pun_word": "robbed, put in a mug",
+            "Pun": "mugged",
+            "sentence": "Coffee has a rough time in our house. It gets mugged every single morning!",
+            "id": 506
+        },
+        {
+            "pun_word": "longs for, fails to hit",
+            "Pun": "misses",
+            "sentence": "My ex still misses my, but her aim is starting to improve.",
+            "id": 507
+        },
+        {
+            "pun_word": "bread mixture, money",
+            "Pun": "dough",
+            "sentence": "I used to be a baker, but I couldn't make enough dough.",
+            "id": 508
+        },
+        {
+            "pun_word": "condiment, getting dressed",
+            "Pun": "dressing",
+            "sentence": "Why did the tomato turn red? Because it saw the salad dressing!",
+            "id": 509
+        },
+        {
+            "pun_word": "hearing, organ of hearing",
+            "Pun": "ear",
+            "sentence": "I used to play piano by ear, but now I use my hands.",
+            "id": 510
+        },
+        {
+            "pun_word": "water hole, interjection",
+            "Pun": "well",
+            "sentence": "You didn’t hear about the three big holes in the ground? Well, well, well.",
+            "id": 511
+        },
+        {
+            "pun_word": "sushi wrap, accept",
+            "Pun": "roll",
+            "sentence": "Sushi addicts never argue, they just roll with it.",
+            "id": 512
+        },
+        {
+            "pun_word": "fish-related, suspicious",
+            "Pun": "fishy",
+            "sentence": "I saw a 50% off sign on a sushi restaurant today... Sounds fishy to me.",
+            "id": 513
+        },
+        {
+            "pun_word": "moving along, making sushi rolls",
+            "Pun": "rolling",
+            "sentence": "Just rolling through life one sushi piece at a time!",
+            "id": 514
+        },
+        {
+            "pun_word": "sushi dish, tumble",
+            "Pun": "roll",
+            "sentence": "Why did the sushi go to the beach? Because it wanted to become a California roll!",
+            "id": 515
+        },
+        {
+            "pun_word": "moving by turning over, entering casually",
+            "Pun": "Rolling",
+            "sentence": "Rolling into the weekend like...",
+            "id": 516
+        },
+        {
+            "pun_word": "uncooked, authentic",
+            "Pun": "raw",
+            "sentence": "Sushi vibes: raw and real!",
+            "id": 517
+        },
+        {
+            "pun_word": "rotating, continuing",
+            "Pun": "rolling",
+            "sentence": "Just keep rolling, just keep rolling...",
+            "id": 518
+        },
+        {
+            "pun_word": "intimate, nearby",
+            "Pun": "close",
+            "sentence": "Keep your friends close and your sushi closer...",
+            "id": 519
+        },
+        {
+            "pun_word": "needy, sticky",
+            "Pun": "clingy",
+            "sentence": "Why did the sushi break up with the seaweed? It felt like it was being too clingy.",
+            "id": 520
+        },
+        {
+            "pun_word": "secret, sushi rolls",
+            "Pun": "wraps",
+            "sentence": "Why don’t sushi chefs share their secrets? They keep them under wraps.",
+            "id": 521
+        },
+        {
+            "pun_word": "making sushi rolls, rotating their eyes",
+            "Pun": "rolling",
+            "sentence": "How do you know a sushi chef is fed up with your jokes? They can’t stop rolling their eyes.",
+            "id": 522
+        },
+        {
+            "pun_word": "fish-related, suspicious",
+            "Pun": "fishy",
+            "sentence": "I saw a 50% off sign on a sushi restaurant today. Sounds fishy to me.",
+            "id": 523
+        },
+        {
+            "pun_word": "clock pointers, human hands",
+            "Pun": "Hands",
+            "sentence": "What did the robber say to the clock? Hands up!",
+            "id": 524
+        },
+        {
+            "pun_word": "pointer, help",
+            "Pun": "hand",
+            "sentence": "Why didn’t the clock work? It needed a hand.",
+            "id": 525
+        },
+        {
+            "pun_word": "great experience, hours",
+            "Pun": "time",
+            "sentence": "If I wanted to have the time of my life, I would work in a clock shop.",
+            "id": 526
+        },
+        {
+            "pun_word": "time periods, clock-face numerals",
+            "Pun": "hours",
+            "sentence": "I can't believe they fired me from the clock factory after all the extra hours I put in...",
+            "id": 527
+        },
+        {
+            "pun_word": "the next day, the future",
+            "Pun": "tomorrow",
+            "sentence": "I heard a great time travel joke tomorrow.",
+            "id": 528
+        },
+        {
+            "pun_word": "24-hour period, daylight hours",
+            "Pun": "day",
+            "sentence": "I got a new 24-hour clock yesterday and it's broken already. It only lasted a day.",
+            "id": 529
+        },
+        {
+            "pun_word": "overtime, hour markers",
+            "Pun": "hours",
+            "sentence": "I can't believe I got fired from the watch factory after all the extra hours I put in.",
+            "id": 530
+        },
+        {
+            "pun_word": "clock time, spare time",
+            "Pun": "time",
+            "sentence": "Yesterday I bought six watches. You could say I have a lot of time on my hands.",
+            "id": 531
+        },
+        {
+            "pun_word": "mirror image, contemplation",
+            "Pun": "reflection",
+            "sentence": "I held up my watch to a mirror. It was time for reflection.",
+            "id": 532
+        },
+        {
+            "pun_word": "moment, clock reading",
+            "Pun": "time",
+            "sentence": "I just got a new watch for my birthday, but it’s already broken. I’ve been meaning to take it into the shop, but it’s never the right time.",
+            "id": 533
+        },
+        {
+            "pun_word": "without time, eternally fashionable",
+            "Pun": "timeless",
+            "sentence": "The clock started a fashion trend. It was known for its \"timeless\" style.",
+            "id": 534
+        },
+        {
+            "pun_word": "clock reading, opportunity",
+            "Pun": "time",
+            "sentence": "I was going to look for my missing watch, but I could never find the time.",
+            "id": 535
+        },
+        {
+            "pun_word": "measured duration, long overdue",
+            "Pun": "time",
+            "sentence": "They're finally making a movie called clocks. It's about time.",
+            "id": 536
+        },
+        {
+            "pun_word": "preserve, fire",
+            "Pun": "Can",
+            "sentence": "How do you get rid of unproductive tomatoes? Can them.",
+            "id": 537
+        },
+        {
+            "pun_word": "sauce, putting on clothes",
+            "Pun": "dressing",
+            "sentence": "Why did the tomato turn red? It saw the salad dressing.",
+            "id": 538
+        },
+        {
+            "pun_word": "romantic partner, fruit",
+            "Pun": "date",
+            "sentence": "Why did the tomato go out with a prune? Because he couldn't find a date!",
+            "id": 539
+        },
+        {
+            "pun_word": "adhesive, concentrated tomato puree",
+            "Pun": "paste",
+            "sentence": "The only way to fix a broken tomato is with tomato paste.",
+            "id": 540
+        },
+        {
+            "pun_word": "sauce-covered, impudent",
+            "Pun": "saucy",
+            "sentence": "What did the macaroni say to the tomato? Don’t get saucy with me!",
+            "id": 541
+        },
+        {
+            "pun_word": "Latin dance, tomato sauce",
+            "Pun": "Salsa",
+            "sentence": "What are tomatoes favorite dance? Salsa.",
+            "id": 542
+        },
+        {
+            "pun_word": "enjoy, condiment",
+            "Pun": "relish",
+            "sentence": "I love to smother my burger with lots of chunky tomato, onion and garlic condiment. I really relish it.",
+            "id": 543
+        },
+        {
+            "pun_word": "equal part, spouse",
+            "Pun": "half",
+            "sentence": "What looks like a half tomato? The other half.",
+            "id": 544
+        },
+        {
+            "pun_word": "press, hug",
+            "Pun": "squeeze",
+            "sentence": "What did the lemon in the salad say to the tomato? Give me a squeeze.",
+            "id": 545
+        },
+        {
+            "pun_word": "easy, light wind",
+            "Pun": "breeze",
+            "sentence": "Coming up with weather puns is a breeze.",
+            "id": 546
+        },
+        {
+            "pun_word": "gusts, is terrible",
+            "Pun": "blows",
+            "sentence": "I hate windy weather. It really blows.",
+            "id": 547
+        },
+        {
+            "pun_word": "controversial, hot",
+            "Pun": "heated",
+            "sentence": "I’m going to discuss global warming on Sunday at a debate. It’s a very heated topic.",
+            "id": 548
+        },
+        {
+            "pun_word": "impressive, hitting",
+            "Pun": "striking",
+            "sentence": "Lightning storms are always so very striking.",
+            "id": 549
+        },
+        {
+            "pun_word": "train driver, electricity carrier",
+            "Pun": "conductor",
+            "sentence": "The man who was driving the train got struck by lightning. It's because he was a good conductor.",
+            "id": 550
+        },
+        {
+            "pun_word": "informative, giving light",
+            "Pun": "enlightening",
+            "sentence": "I received a message from the sun, it was enlightening.",
+            "id": 551
+        },
+        {
+            "pun_word": "autumn, tumble",
+            "Pun": "fall",
+            "sentence": "It was a terrible summer for Humpty Dumpty... but he had a great fall.",
+            "id": 552
+        },
+        {
+            "pun_word": "surprise, rotation",
+            "Pun": "twist",
+            "sentence": "Did you hear of the story of the tornado? There is a twist at the end!",
+            "id": 553
+        },
+        {
+            "pun_word": "drops, descends",
+            "Pun": "falls",
+            "sentence": "What falls but never hits the ground? The temperature.",
+            "id": 554
+        },
+        {
+            "pun_word": "spray water, make a big impression",
+            "Pun": "splash",
+            "sentence": "Make a splash!",
+            "id": 555
+        },
+        {
+            "pun_word": "desirable partner, fish",
+            "Pun": "catch",
+            "sentence": "You are a real catch.",
+            "id": 556
+        },
+        {
+            "pun_word": "plunge underwater, begin enthusiastically",
+            "Pun": "dive",
+            "sentence": "Let's dive into this adventure",
+            "id": 557
+        },
+        {
+            "pun_word": "caught, addicted",
+            "Pun": "hooked",
+            "sentence": "I’m not a fish, but I’m hooked",
+            "id": 558
+        },
+        {
+            "pun_word": "water spray, big impression",
+            "Pun": "splash",
+            "sentence": "Living life one splash at a time!",
+            "id": 559
+        },
+        {
+            "pun_word": "aviator, whale species",
+            "Pun": "pilot",
+            "sentence": "What kind of whale flies? – A pilot whale!",
+            "id": 560
+        },
+        {
+            "pun_word": "blue-colored, sad",
+            "Pun": "Blue",
+            "sentence": "Why was the whale so sad? – Because she was a Blue whale.",
+            "id": 561
+        },
+        {
+            "pun_word": "sob, whale fat",
+            "Pun": "blubber",
+            "sentence": "Have you ever seen a fish cry? No, but I have seen a whale blubber!",
+            "id": 562
+        },
+        {
+            "pun_word": "predatory fish, card cheat",
+            "Pun": "shark",
+            "sentence": "Why did the whale refuse to play cards? It was afraid of the shark.",
+            "id": 563
+        },
+        {
+            "id": 564,
+            "pun_word": "fielding, undecided",
+            "Pun": "defense",
+            "sentence": "The baseball player couldnâ€™t decide because he was on defense."
+        },
+        {
+            "id": 565,
+            "pun_word": "open land, area of study",
+            "Pun": "field",
+            "sentence": "Meet me at the field."
+        },
+        {
+            "id": 566,
+            "pun_word": "left turns, remaining ones",
+            "Pun": "lefts",
+            "sentence": "Whereâ€™s home? Take three lefts. Canâ€™t miss it."
+        },
+        {
+            "id": 567,
+            "pun_word": "didn't hear, failed to hit",
+            "Pun": "missed",
+            "sentence": "Did you hear the one about the fast pitch? Never mind. You just missed it."
+        },
+        {
+            "id": 568,
+            "pun_word": "travels, extends",
+            "Pun": "goes",
+            "sentence": "What goes all the way around the baseball field but never moves? The fence."
+        },
+        {
+            "id": 569,
+            "pun_word": "deteriorate, let down",
+            "Pun": "fail",
+            "sentence": "Whatâ€™s a baseball player do when his eyesight starts to fail him? He takes a job as an umpire."
+        },
+        {
+            "id": 570,
+            "pun_word": "communicate, baseball plate",
+            "Pun": "base",
+            "sentence": "How do baseball players keep in touch? They touch base every once in a while."
+        },
+        {
+            "id": 571,
+            "pun_word": "baseball infielder, brief stop",
+            "Pun": "shortstop",
+            "sentence": "Which takes longer to run: from first to second base or from second to third base? From second to third base, because there is a shortstop in the middle"
+        },
+        {
+            "id": 572,
+            "pun_word": "pit, next after on-deck",
+            "Pun": "hole",
+            "sentence": "We couldnâ€™t find the next batter because he was in the hole."
+        },
+        {
+            "id": 573,
+            "pun_word": "empty space, hang time",
+            "Pun": "air",
+            "sentence": "Basketball is the art of turning air into points."
+        },
+        {
+            "id": 574,
+            "pun_word": "certain, certainly",
+            "Pun": "sure",
+            "sentence": "Winning isn't everything, but it sure is fun."
+        },
+        {
+            "id": 575,
+            "pun_word": "basketball player, wealthy show-off",
+            "Pun": "baller",
+            "sentence": "I tried to be humble, but then I remembered I'm a baller."
+        },
+        {
+            "id": 576,
+            "pun_word": "jumping, recovering",
+            "Pun": "Bouncing",
+            "sentence": "Bouncing into my new year like..."
+        },
+        {
+            "id": 577,
+            "pun_word": "leap, basketball shot",
+            "Pun": "jump",
+            "sentence": "Why are frogs so good at basketball? Because they always make jump shots."
+        },
+        {
+            "id": 578,
+            "pun_word": "bread exterior, elite class",
+            "Pun": "crust",
+            "sentence": "What's the most sophisticated kind of bread? The upper crust."
+        },
+        {
+            "id": 579,
+            "pun_word": "develop mold, become old",
+            "Pun": "grow",
+            "sentence": "Two slices of bread decided to leave the bakery. I heard that they wanted to grow mold together."
+        },
+        {
+            "id": 580,
+            "pun_word": "prize, dessert",
+            "Pun": "cake",
+            "sentence": "Iâ€™m here to take the cake and eat it too."
+        },
+        {
+            "id": 581,
+            "pun_word": "acid reflux, candle burns",
+            "Pun": "heartburn",
+            "sentence": "Doctor Doctor, I get heartburn every time I eat birthday cake. Doctor: Next time, take off the candles... (See More Doctor Doctor Jokes)"
+        },
+        {
+            "id": 582,
+            "pun_word": "piece, sample of everyday life",
+            "Pun": "slice",
+            "sentence": "I'm trying to cut back on cake, but it's just so tempting. I guess you could say it's a slice of life."
+        },
+        {
+            "id": 583,
+            "pun_word": "happy, extinguished",
+            "Pun": "delighted",
+            "sentence": "You can make the candles on your cake really happy by blowing them out - theyâ€™ll be delighted..."
+        },
+        {
+            "id": 584,
+            "pun_word": "circulate blood, excite",
+            "Pun": "pump",
+            "sentence": "Why did the heart become a musician? It just wanted to pump up the crowd."
+        },
+        {
+            "id": 585,
+            "pun_word": "route, familiarity",
+            "Pun": "way",
+            "sentence": "Why don't hearts ever get lost? They always know their way around the ventricles."
+        },
+        {
+            "id": 586,
+            "pun_word": "anxiety, physical strain",
+            "Pun": "stress",
+            "sentence": "What did the cardiologist say to the impatient heart? \"Relax, itâ€™s just a stress test.\""
+        },
+        {
+            "id": 587,
+            "pun_word": "circulating blood, lifting weights",
+            "Pun": "pumping",
+            "sentence": "How do hearts stay in shape? By pumping iron!"
+        },
+        {
+            "id": 588,
+            "pun_word": "pass by, heart surgery",
+            "Pun": "bypass",
+            "sentence": "Don't let life bypass you..."
+        },
+        {
+            "id": 589,
+            "pun_word": "warm and sincere, full of hearts",
+            "Pun": "hearty",
+            "sentence": "Wishing you a hearty holiday season and lots of love!"
+        },
+        {
+            "id": 590,
+            "pun_word": "musical pulse, heartbeat",
+            "Pun": "beat",
+            "sentence": "We're a perfect match – you're the rhythm to my beat!"
+        },
+        {
+            "id": 591,
+            "pun_word": "moment, rhythm",
+            "Pun": "time",
+            "sentence": "Living life one heartbeat at a time."
+        },
+        {
+            "id": 592,
+            "pun_word": "gloves, kittens",
+            "Pun": "mittens",
+            "sentence": "Did you hear about the cat who swallowed a ball of wool? She had mittens."
+        },
+        {
+            "id": 593,
+            "pun_word": "elves, assistants",
+            "Pun": "helpers",
+            "sentence": "Santaâ€™s little helpers reporting for duty!"
+        },
+        {
+            "id": 594,
+            "pun_word": "present, talent",
+            "Pun": "gift",
+            "sentence": "Family: the gift that keeps on giving."
+        },
+        {
+            "id": 595,
+            "pun_word": "coffee brewer, weightlifting lift",
+            "Pun": "press",
+            "sentence": "What's a barista's favorite exercise at the gym? The French press."
+        },
+        {
+            "id": 596,
+            "pun_word": "sharp-tasting, unpleasant",
+            "Pun": "bitter",
+            "sentence": "What happened when one friend forgot to brew her pal a coffee? Their friendship came to a bitter end."
+        },
+        {
+            "id": 597,
+            "pun_word": "secrets, coffee seeds",
+            "Pun": "beans",
+            "sentence": "Spill the beans, but not the coffee."
+        },
+        {
+            "id": 598,
+            "pun_word": "foam, empty talk",
+            "Pun": "froth",
+            "sentence": "I was reading a book about the origin of cappuccino but it was all froth and no substance."
+        },
+        {
+            "id": 599,
+            "pun_word": "coffee, beer",
+            "Pun": "brew",
+            "sentence": "How does a penguin drink coffee? Ice cold brew!"
+        },
+        {
+            "id": 600,
+            "pun_word": "addiction, difficulty",
+            "Pun": "problem",
+            "sentence": "I donâ€™t have a problem with coffee. I have a problem without it!"
+        },
+        {
+            "id": 601,
+            "pun_word": "insect, sport",
+            "Pun": "cricket",
+            "sentence": "A series of insects was dancing on the sports field. It was a cricket ball."
+        },
+        {
+            "id": 602,
+            "pun_word": "formal dance, cricket ball",
+            "Pun": "ball",
+            "sentence": "What's the difference between Cinderella and a bad batsman? Cinderella knows when to leave the ball!"
+        },
+        {
+            "id": 603,
+            "pun_word": "roll, overwhelm",
+            "Pun": "bowl",
+            "sentence": "You really bowl me over."
+        },
+        {
+            "id": 604,
+            "pun_word": "travel by car, push forward",
+            "Pun": "drive",
+            "sentence": "Let's drive into the weekend."
+        },
+        {
+            "id": 605,
+            "pun_word": "mark, limit",
+            "Pun": "line",
+            "sentence": "I'm in a lawsuit with a pen company. I just can't seem to draw the line."
+        },
+        {
+            "id": 606,
+            "pun_word": "offense, fashion mistake",
+            "Pun": "crime",
+            "sentence": "You just committed a fashion crime... and I'm the witness."
+        },
+        {
+            "id": 607,
+            "pun_word": "illegally, extremely",
+            "Pun": "unlawfully",
+            "sentence": "This is unlawfully good."
+        },
+        {
+            "id": 608,
+            "pun_word": "culpable, indulgent",
+            "Pun": "guilty",
+            "sentence": "Pleading guilty... to good taste."
+        },
+        {
+            "id": 609,
+            "pun_word": "big, free",
+            "Pun": "large",
+            "sentence": "Weight loss pills stolen this morning - police say suspects are still at large."
+        },
+        {
+            "id": 610,
+            "pun_word": "depend on, calculate",
+            "Pun": "count",
+            "sentence": "What do you get when you cross a dog and a calculator? A friend you can count on!"
+        },
+        {
+            "id": 611,
+            "pun_word": "dog lead, strict control",
+            "Pun": "leash",
+            "sentence": "He has to constantly call her to check in. She has him on a short leash."
+        },
+        {
+            "id": 612,
+            "pun_word": "exterior, outer side",
+            "Pun": "outside",
+            "sentence": "What side of a duck has the most feathers? The outside."
+        },
+        {
+            "id": 613,
+            "pun_word": "exterior, outdoors",
+            "Pun": "outside",
+            "sentence": "What side of a duck has the nicest feathers? The outside."
+        },
+        {
+            "id": 614,
+            "pun_word": "jogging, flowing",
+            "Pun": "Running",
+            "sentence": "What sport are eggs best at? Running."
+        },
+        {
+            "id": 615,
+            "pun_word": "one who takes in shocks, device that dampens shocks",
+            "Pun": "absorber",
+            "sentence": "What's another name for an electrical apprentice? A shock absorber"
+        },
+        {
+            "id": 616,
+            "pun_word": "leap, shot taken while jumping",
+            "Pun": "jump",
+            "sentence": "Why are frogs so good at basketball? Because they always make jump shots!"
+        },
+        {
+            "id": 617,
+            "pun_word": "leap, increase",
+            "Pun": "Jump",
+            "sentence": "Jump for joy, it's your birthday."
+        },
+        {
+            "id": 618,
+            "pun_word": "jumping, very",
+            "Pun": "hopping",
+            "sentence": "Wishing you a hopping good New Year! (Can be used for any seasonal event!)"
+        },
+        {
+            "id": 619,
+            "pun_word": "control, strain again",
+            "Pun": "restrain",
+            "sentence": "The tea leaves were rather cross at being used twice; they could hardly restrain themselves."
+        },
+        {
+            "id": 620,
+            "pun_word": "lift, celebrate noisily",
+            "Pun": "raise",
+            "sentence": "How do construction workers party? They raise the roof."
+        },
+        {
+            "id": 621,
+            "pun_word": "sleeping, abducting a child",
+            "Pun": "napping",
+            "sentence": "Did you hear about the kid napping? He woke up."
+        },
+        {
+            "id": 622,
+            "pun_word": "mathematical division, eyesight",
+            "Pun": "division",
+            "sentence": "He wears glasses during math because it improves division."
+        },
+        {
+            "id": 623,
+            "pun_word": "happy, without light",
+            "Pun": "delighted",
+            "sentence": "I should have been sad when my flash light batteries died, but I was delighted."
+        },
+        {
+            "id": 624,
+            "pun_word": "dental restorations, emotions",
+            "Pun": "fillings",
+            "sentence": "Be kind to your dentist because he has fillings too."
+        },
+        {
+            "id": 625,
+            "pun_word": "barrier, damn",
+            "Pun": "dam",
+            "sentence": "I saw a beaver movie last night, it was the best dam movie ever."
+        },
+        {
+            "id": 626,
+            "pun_word": "camouflage-patterned, concealed",
+            "Pun": "camouflage",
+            "sentence": "I went to buy some camouflage trousers the other day, but I couldn't find any."
+        },
+        {
+            "id": 627,
+            "pun_word": "obvious, a parent",
+            "Pun": "apparent",
+            "sentence": "After the birth of your first child, your role in life will become apparent."
+        },
+        {
+            "id": 628,
+            "pun_word": "hit, joke payoff",
+            "Pun": "punch",
+            "sentence": "Jokes with punch lines can be painfully funny."
+        },
+        {
+            "id": 629,
+            "pun_word": "heavens, upper limit",
+            "Pun": "sky",
+            "sentence": "I wanted to be an astronaut when I was a kid but my parents told me the sky was the limit."
+        },
+        {
+            "id": 630,
+            "pun_word": "standing outside, exceptional",
+            "Pun": "outstanding",
+            "sentence": "I'm going to stand outside, if anyone asks where I am tell them I am outstanding."
+        },
+        {
+            "id": 631,
+            "pun_word": "plant roots, mathematical roots",
+            "Pun": "roots",
+            "sentence": "Why do plants hate math? Because it gives them square roots."
+        },
+        {
+            "id": 632,
+            "pun_word": "observing, keeping guard",
+            "Pun": "watching",
+            "sentence": "Caution: Garden Gnomes May Be Watching!"
+        },
+        {
+            "id": 633,
+            "pun_word": "expansion, tumor",
+            "Pun": "Growth",
+            "sentence": "Caution: Extreme Growth Ahead!"
+        },
+        {
+            "id": 634,
+            "pun_word": "operate a car, hit a golf ball",
+            "Pun": "drive",
+            "sentence": "If you drink don't drive. Don't even putt."
+        },
+        {
+            "id": 635,
+            "pun_word": "difficult, coarse",
+            "Pun": "rough",
+            "sentence": "It's a rough life."
+        },
+        {
+            "id": 636,
+            "pun_word": "putting surface, grass",
+            "Pun": "green",
+            "sentence": "After hitting it short: \"Well, it's on the green... in theory.\""
+        },
+        {
+            "id": 637,
+            "pun_word": "mishit, buttocks",
+            "Pun": "duff",
+            "sentence": "Watching someone duff it: \"Classic example of body saying yes, hands saying nope.\""
+        },
+        {
+            "id": 638,
+            "pun_word": "trajectory, spoken sentence",
+            "Pun": "line",
+            "sentence": "After a near miss: \"Right line, wrong planet.\""
+        },
+        {
+            "id": 639,
+            "pun_word": "row of text, aim a putt",
+            "Pun": "line",
+            "sentence": "Watching someone line it up for too long: \"You writing a novel or hitting a putt?\""
+        },
+        {
+            "id": 640,
+            "pun_word": "golf-course grass, safe way",
+            "Pun": "fairway",
+            "sentence": "Whatâ€™s the difference between a golfer and a skydiver? A skydiver has a better chance of landing on the fairway."
+        },
+        {
+            "id": 641,
+            "pun_word": "golf stroke, mood changes",
+            "Pun": "swing",
+            "sentence": "Why did the golfer go to therapy? He had too many issues with his swing."
+        },
+        {
+            "id": 642,
+            "pun_word": "summit, success",
+            "Pun": "top",
+            "sentence": "Come on, we need to climb to the top if we want to reach our goals!"
+        },
+        {
+            "id": 643,
+            "pun_word": "mirror images, thoughts",
+            "Pun": "reflections",
+            "sentence": "Why did Noel Gallagher quit his job at the mirror factory? He couldnâ€™t stand all the reflections of Liam."
+        },
+        {
+            "id": 644,
+            "pun_word": "attempting, annoying",
+            "Pun": "trying",
+            "sentence": "You're the best without even trying!"
+        },
+        {
+            "id": 645,
+            "pun_word": "handle, bring down an opponent",
+            "Pun": "tackle",
+            "sentence": "Let's tackle today like a pro!"
+        },
+        {
+            "id": 646,
+            "pun_word": "struck me, occurred to me",
+            "Pun": "hit",
+            "sentence": "I couldn't figure out why a male sheep is called a Ram…then it hit me."
+        },
+        {
+            "id": 647,
+            "pun_word": "dropping downward, the act of dropping downward",
+            "Pun": "falling",
+            "sentence": "I saw a sign that said falling rocks, so I tried and it doesn't."
+        },
+        {
+            "id": 648,
+            "pun_word": "camouflage-patterned, concealed",
+            "Pun": "camouflage",
+            "sentence": "I went to buy some camouflage trousers the other day, but I couldn't find any."
+        },
+        {
+            "id": 649,
+            "pun_word": "perceive visually, envision",
+            "Pun": "see",
+            "sentence": "I think i want a job cleaning mirrors. It's just something i can see myself doing!"
+        },
+        {
+            "id": 650,
+            "pun_word": "became longer, became appealing",
+            "Pun": "grew",
+            "sentence": "I use to hate facial hair. But then it grew on me!"
+        },
+        {
+            "id": 651,
+            "pun_word": "sleeping, abducting",
+            "Pun": "napping",
+            "sentence": "Did you hear about the kid napping? He woke up."
+        },
+        {
+            "id": 652,
+            "pun_word": "making generalizations, typing on a stereo",
+            "Pun": "stereotyping",
+            "sentence": "People who plug their computer keyboards into hi-fi systems aren't idiots. That would be stereotyping."
+        },
+        {
+            "id": 653,
+            "pun_word": "overcame, jumped over",
+            "Pun": "over",
+            "sentence": "I used to have a fear of hurdles... then i got over it."
+        },
+        {
+            "id": 654,
+            "pun_word": "dropping downward, the act of dropping downward",
+            "Pun": "falling",
+            "sentence": "I saw a sign that said falling rocks, so I tried and it doesn't."
+        },
+        {
+            "id": 655,
+            "pun_word": "under the covers, secretly disguised",
+            "Pun": "undercover",
+            "sentence": "What does a spy do when he gets cold? He goes undercover."
+        },
+        {
+            "id": 656,
+            "pun_word": "uncooked, unfair",
+            "Pun": "raw",
+            "sentence": "What do you call an expensive sushi? A raw deal!"
+        },
+        {
+            "id": 657,
+            "pun_word": "unit of time, ranked after",
+            "Pun": "second",
+            "sentence": "11:59:59 am is my favourite time of day. Itâ€™s second to noon."
+        },
+        {
+            "id": 658,
+            "pun_word": "backward, reminded me of the past",
+            "Pun": "back",
+            "sentence": "Thinking about an old car of mine that got stuck in reverse gear. That took me back."
+        },
+        {
+            "id": 659,
+            "pun_word": "disclose, reveal",
+            "Pun": "tell",
+            "sentence": "Itâ€™s important to always remove your watch before telling any secrets. Time will tell."
+        },
+        {
+            "id": 660,
+            "pun_word": "extra hours, above the clock",
+            "Pun": "overtime",
+            "sentence": "A man put a clock under his desk because he wanted to work overtime."
+        },
+        {
+            "id": 661,
+            "pun_word": "watch pointers, human hands",
+            "Pun": "hands",
+            "sentence": "Did you hear about the lazy watchmaker? He was hands down the slowest worker."
+        },
+        {
+            "id": 662,
+            "pun_word": "tighten the spring, relax",
+            "Pun": "wind",
+            "sentence": "Did you hear about the watch that went to therapy? It was just trying to wind down."
+        },
+        {
+            "id": 663,
+            "pun_word": "clock pointers, unquestionably",
+            "Pun": "hands",
+            "sentence": "6:30 is the best time on a clock, hands down."
+        },
+        {
+            "id": 664,
+            "pun_word": "relocated plant, transgender plant",
+            "Pun": "Transplant",
+            "sentence": "What do you call a tomato that self-identifies as a carrot? A Transplant."
+        },
+        {
+            "id": 665,
+            "pun_word": "secretly, under shelter",
+            "Pun": "undercover",
+            "sentence": "How does a spy avoid the rain? He goes undercover."
+        },
+        {
+            "id": 666,
+            "pun_word": "hues, flags",
+            "Pun": "colors",
+            "sentence": "A pilot friend of mine took the flight exam and flew past a rainbow. No wonder, he passed with flying colors."
+        },
+        {
+            "id": 667,
+            "pun_word": "shadow, insults",
+            "Pun": "shade",
+            "sentence": "The clouds can be quite rude. They are always throwing shade."
+        },
+        {
+            "id": 668,
+            "pun_word": "hunched back, humpback whale",
+            "Pun": "hunchback",
+            "sentence": "What do you call a whale with bad posture? A hunchback whale."
+        },
+        {
+            "id": 669,
+            "pun_word": "stooped back, humpback whale",
+            "Pun": "hunchback",
+            "sentence": "What do you call a 100 year old whale? A hunchback whale."
+        }
+    ]
+}

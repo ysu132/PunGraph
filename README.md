@@ -1,4 +1,4 @@
-# Pun Inference
+# PunGraph
 
 A compact collection of English pun data and phonetic-similarity resources for
 pun detection, interpretation, generation, and retrieval experiments.
